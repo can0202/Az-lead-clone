@@ -1,0 +1,82 @@
+.kanban_wrapper {
+  // height: calc(100vh - 135px);
+  @media screen and (max-width: 767px) {
+    padding: 16px;
+  }
+
+  :global {
+    .react-kanban-board {
+      padding: 0px;
+      height: calc(100vh - 148px);
+      align-items: normal !important;
+
+      // @media screen and (max-width: 820px) {
+      //   max-height: calc(100vh - 200px);
+      // }
+
+      // @media screen and (max-width: 768px) {
+      //   max-height: calc(100vh - 188px);
+      // }
+    }
+
+    .react-kanban-column {
+      border-radius: 16px;
+      padding: 12px;
+      margin: 0;
+      background-color: #fcfcfce8;
+      width: 392px;
+      position: relative;
+      margin-right: 16px;
+      max-height: calc(100vh - 165px);
+
+      @media screen and (max-width: 767px) {
+        width: 316px;
+      }
+
+      // opacity: 0.96;
+    }
+
+    .react-kanban-column > div {
+      &:nth-child(2) {
+        max-height: calc(100vh - 242px);
+        overflow: auto;
+        -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+
+        > div:not(:last-child) {
+          margin-bottom: 8px;
+        }
+
+        // @media screen and (max-width: 1024px) {
+        //   // for ipad pro
+        //   max-height: calc(100vh - 510px);
+        //   overflow: auto;
+        // }
+
+        // @media screen and (max-width: 820px) {
+        //   // for ipad air
+        //   max-height: calc(100vh - 326px);
+        // }
+
+        // @media screen and (max-width: 768px) {
+        //   // for ipad mini
+        //   max-height: calc(100vh - 310px);
+        //   overflow: auto;
+        // }
+      }
+    }
+
+    .column-paging {
+      background: transparent;
+      position: absolute;
+      bottom: 0px;
+      right: 0;
+      width: 100%;
+      padding: 12px;
+      border-radius: 0 0 16px 16px;
+    }
+  }
+}

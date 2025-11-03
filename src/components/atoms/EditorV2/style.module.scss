@@ -1,0 +1,30 @@
+.editor {
+  :global {
+    .ck-content {
+      resize: vertical; /* Cho phép resize theo cả chiều ngang và dọc */
+      overflow: auto; /* Hiển thị thanh cuộn khi cần */
+      min-height: 150px;
+      max-height: 600px;
+      min-width: 100%;
+      max-width: 100%;
+      border: 1px solid #ddd;
+      box-sizing: border-box;
+      scrollbar-width: thin !important; /* Đặt độ rộng thanh cuộn mỏng hơn */
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+    }
+  }
+}
+
+.editor {
+  :global {
+    .ck-content::before {
+      content: attr(data-placeholder); /* Hiển thị placeholder */
+      color: #888; /* Màu của placeholder */
+      display: block;
+      position: absolute;
+      pointer-events: none;
+      left: 12px;
+      top: 12px;
+    }
+  }
+}

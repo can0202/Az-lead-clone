@@ -1,0 +1,157 @@
+// .app_pagination {
+//   text-align: center;
+
+//   :global {
+
+//     li {
+//       height: 29px !important;
+//       min-width: 29px !important;
+
+//       &:not(:last-child) {
+//         margin-right: 4px !important;
+//       }
+
+//       a {
+//         display: flex !important;
+//         height: 100%;
+//         align-items: center;
+//         justify-content: center;
+//         padding: 0 !important;
+//         color: #6C6868 !important;
+//       }
+//     }
+
+//     li,
+//     li button {
+//       border-radius: 50% !important;
+//       border: none !important;
+
+//       &.ant-pagination-item-active {
+//         background-color: #D1132A !important;
+
+//         a {
+//           color: #fff !important;
+//         }
+//       }
+
+//     }
+
+//     .ant-pagination-options {
+//       display: none;
+//     }
+//   }
+// }
+
+.app_pagination {
+  text-align: right;
+  padding: 0 !important;
+  margin: 0px !important;
+  border-radius: 8px;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  // height: 64px;
+
+  &::after {
+    display: none;
+  }
+
+  @media (max-width: 500px) {
+    text-align: center;
+  }
+
+  :global {
+
+    li,
+    li button {
+      &.ant-pagination-item-active {
+        background-color: #E9EFF9 !important;
+
+        a {
+          color: #fff !important;
+        }
+      }
+
+    }
+
+    .ant-pagination-options {
+      display: none;
+      margin: 0 !important;
+    }
+
+    .ant-pagination-total-text {
+      position: absolute;
+      left: 12px;
+      width: 80%;
+      font-weight: 500;
+      line-height: 40px;
+      height: 40px;
+    }
+
+    .ant-pagination-item {
+      border: none !important;
+      border-radius: 8px !important;
+      height: 40px !important;
+      width: 40px;
+
+      @media screen and (max-width: 767px) {
+        height: 36px !important;
+        width: 36px;
+      }
+
+      >div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        color: #5E6368;
+        font-weight: 500;
+      }
+    }
+
+    .ant-pagination-item-active {
+      >div {
+        color: #17418A;
+      }
+    }
+
+    .ant-pagination-prev,
+    .ant-pagination-next {
+      border-radius: 8px !important;
+      border: 1px solid #CED3D9 !important;
+      background: #FCFCFC;
+      height: 40px !important;
+      width: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @media screen and (max-width: 767px) {
+        height: 36px !important;
+        width: 36px;
+      }
+
+      >div {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    }
+
+    .ant-pagination-disabled {
+      background-color: #EBEDEF;
+
+      path {
+        fill: #9FA6AD;
+      }
+    }
+
+    .ant-pagination-jump-next,
+    .ant-pagination-jump-prev {
+      height: 40px !important;
+      width: 40px;
+    }
+  }
+}

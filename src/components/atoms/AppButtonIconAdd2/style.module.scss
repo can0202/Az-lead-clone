@@ -1,0 +1,10 @@
+.button_icon_add {
+  text-align: right;
+
+  :global {
+    svg {
+      cursor: pointer;
+      display: inline-flex;
+    }
+  }
+}

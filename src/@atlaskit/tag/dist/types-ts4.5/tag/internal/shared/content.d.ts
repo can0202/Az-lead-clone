@@ -1,0 +1,9 @@
+/** @jsxRuntime classic */
+/** @jsx jsx */
+import { jsx } from '@emotion/react';
+import type { SimpleTagProps } from './types';
+interface ContentProps extends SimpleTagProps {
+    isRemovable?: boolean;
+}
+declare const Content: ({ elemBefore, isRemovable, text, color, href, linkComponent, }: ContentProps) => jsx.JSX.Element;
+export default Content;

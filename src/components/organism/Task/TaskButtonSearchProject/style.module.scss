@@ -1,0 +1,29 @@
+.task_button_search {
+  :global {
+
+    .ant-select {
+      height: 36px;
+    }
+
+    .ant-select-selector {
+      // text-indent: 18px;
+      border: none !important;
+
+      &:hover,
+      &:focus,
+      &:focus-within {
+        border: none !important;
+        box-shadow: none !important;
+      }
+
+      .ant-select-prefix {
+        height: 20px;
+      }
+
+      .ant-select-selection-item,
+      .ant-select-selection-placeholder {
+        color: #fff !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+.select-board {
+  padding: 16px;
+
+  .workspace,
+  .role {
+    margin-right: 4px;
+  }
+
+  &.is-scroll {
+    padding: 16px 8px 16px 16px;
+
+    // .workspace,
+    // .role {
+    //   max-height: calc(100vh - 497px);
+    //   overflow: auto;
+    //   padding-right: 12px;
+    // }
+  }
+
+  &-title {
+    h1 {
+      font-size: 24px;
+      line-height: 32px;
+      margin: 0;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #7c8288;
+      margin-bottom: 0;
+
+      strong {
+        color: #111418;
+      }
+    }
+  }
+}
+
+.select_board_content {
+  overflow: auto;
+  overflow-x: hidden;
+  height: 290px;
+  padding-right: 8px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+}

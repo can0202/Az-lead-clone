@@ -1,0 +1,102 @@
+.checkbox_employee {
+  :global {
+    .ant-checkbox-inner {
+      border-radius: 50% !important;
+    }
+
+    .ant-checkbox-checked {
+      .ant-checkbox-inner {
+        border: 1px solid #215dc4 !important;
+        background-color: #215dc4 !important;
+      }
+    }
+
+    .ant-checkbox {
+      &:hover {
+        .ant-checkbox-inner {
+          border: 1px solid #215dc4 !important;
+        }
+      }
+    }
+  }
+
+  &:hover {
+    .ant-checkbox-inner {
+      border: 1px solid #215dc4 !important;
+    }
+  }
+}
+
+.radio_employee_role {
+  :global {
+    .ant-radio-checked {
+      .ant-radio-inner {
+        background-color: #215dc4 !important;
+        border: 1px solid #215dc4 !important;
+      }
+    }
+  }
+}
+
+.employee_add_form {
+  > :first-child {
+    margin-bottom: 16px !important;
+  }
+
+  :global {
+    .ant-form-item-control-input {
+      min-height: auto !important;
+    }
+  }
+}
+
+.app_card_employee {
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  margin-bottom: 0 !important;
+  transition: 0.3s ease;
+
+  &:hover {
+    cursor: pointer;
+    border: 0.5px solid #83A3B6;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05), 0px 0px 0px 4px #D6E0E7;
+  }
+
+  :global {
+    .info {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 8px;
+      padding: 0;
+    }
+
+    .avatar {
+      border-radius: 50%;
+    }
+
+    .status {
+      border-radius: 999px;
+      width: fit-content;
+      padding: 4px 6px;
+      display: flex;
+      flex-direction: row;
+      gap: 4px;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}
+
+.avatar_text {
+  height: 80px;
+  width: 80px;
+  background: #e9eff9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 16px;
+  color: #316585;
+  border-radius: 50%;
+}

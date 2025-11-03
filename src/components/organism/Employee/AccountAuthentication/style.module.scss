@@ -1,0 +1,41 @@
+.employee_approval_card {
+  :global {
+    p {
+      color: #6c6868;
+    }
+
+    .ant-typography {
+      margin-bottom: 4px;
+      display: block;
+    }
+  }
+}
+
+.image_wrap {
+  :global {
+
+    .ant-image,
+    .video-wrap {
+      position: relative;
+      height: 0;
+      width: 50%;
+      padding-top: 35%;
+
+      img,
+      video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 1px solid #F5F5F5;
+        border-radius: 8px;
+      }
+    }
+
+    .ant-image-mask {
+      border-radius: 8px;
+    }
+  }
+}

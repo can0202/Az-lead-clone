@@ -1,0 +1,28 @@
+.app_sortable_table_wrapper {
+  height: 100%;
+  overflow: hidden;
+
+  :global {
+    .ant-spin-nested-loading {
+      // height: 300px !important;
+    }
+
+    .ant-table-thead .ant-table-cell::before {
+      position: absolute;
+      top: 50%;
+      inset-inline-end: 0;
+      width: 1px;
+      height: 1.6em;
+      background-color: #f0f0f0;
+      transform: translateY(-50%);
+      transition: background-color 0.2s;
+      content: "";
+    }
+
+    .ant-table-wrapper {
+      overflow: visible !important;
+      border: none !important;
+      border-radius: 0 !important;
+    }
+  }
+}

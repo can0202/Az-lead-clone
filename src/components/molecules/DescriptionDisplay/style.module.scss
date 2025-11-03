@@ -1,0 +1,39 @@
+$content-border: 1px solid #ddd;
+$content-background: #f9f9f9;
+$button-bg: #316585;
+
+.description_display {
+  padding-right: 10px;
+  border: 1px solid #ced3d9;
+  border-radius: 8px;
+  padding: 12px 6px 12px 12px;
+
+  :global {
+    img {
+      border-radius: 12px;
+    }
+  }
+}
+
+.contentContainer {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  border-radius: 5px;
+
+  &.collapsed {
+    max-height: 130px; // Chiều cao ban đầu khi bị thu gọn
+  }
+
+  &.expanded {
+    max-height: none; // Hiển thị toàn bộ nội dung
+  }
+}
+
+.toggleButton {
+  margin-top: 10px;
+  color: $button-bg;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}

@@ -1,0 +1,16 @@
+.account_item {
+  border: none;
+  padding: 0;
+  background-color: #FCFCFC;
+
+  :global {
+    .ant-card-body {
+      padding: 0 !important;
+
+
+      &::before {
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+.dashboard {
+  :global {
+    .ant-card-body {
+      padding: 16px;
+      border-color: #ced3d9;
+      border-radius: 12px;
+    }
+  }
+}
+
+.statistics {
+  border-radius: 16px;
+  padding: 16px;
+  background: rgba(252, 252, 252, 0.98);
+}
+
+.statistics_header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+
+  @media screen and (max-width: 767px) {
+    flex-direction: column;
+  }
+
+  :global {
+    .icon-info {
+      margin-left: auto;
+      width: 18px;
+      height: 18px;
+      color: #121111;
+    }
+
+    div {
+      @media screen and (max-width: 767px) {
+        width: 100% !important;
+      }
+    }
+
+    .ant-select {
+      width: 230px !important;
+
+      @media screen and (max-width: 767px) {
+        width: 100% !important;
+      }
+    }
+
+    .ant-picker {
+      @media screen and (max-width: 767px) {
+        width: 100%;
+      }
+    }
+  }
+}
+
+.statistics_col_left,
+.statistics_col_right {
+  @media screen and (max-width: 767px) {
+    width: 100%;
+  }
+}
+
+.statistics_col_left {
+  @media screen and (max-width: 767px) {
+    order: 1;
+  }
+}
+
+.statistics_col_right {
+  :global {
+    @media screen and (max-width: 767px) {
+      .ant-tag {
+        width: 100%;
+      }
+    }
+  }
+
+}
+
+.statistics_chart {
+  :global {
+    .ant-card-body {
+      min-height: 370px;
+      height: 100%;
+    }
+
+    .ant-card {
+      background-color: transparent !important;
+      border-radius: 12px !important;
+      height: 100%;
+      border-color: #ced3d9 !important;
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.app_add_button {
+  min-width: 100px;
+  width: 100px;
+  height: 36px !important;
+  padding: 8px !important;
+  border: unset;
+
+  @media screen and (max-width: 767px) {
+    width: auto !important;
+    min-width: auto !important;
+  }
+}

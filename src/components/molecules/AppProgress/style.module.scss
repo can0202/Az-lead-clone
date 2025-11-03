@@ -1,0 +1,70 @@
+.app_progress {
+  width: 440px;
+  margin: auto;
+  // text-align: center;
+
+
+  @media (max-width: 575px) {
+    width: auto;
+  }
+
+  :global {
+    .ant-steps-item-icon {
+      background-color: unset !important;
+      border: 1px solid #ced3d9 !important;
+    }
+
+    .ant-steps-icon {
+      top: -1px !important;
+      font-weight: 500 !important;
+      color: #9fa6ad;
+    }
+
+    .ant-steps-item-active {
+      .ant-steps-item-icon {
+        background-color: unset !important;
+        border: 2px solid #27516A !important;
+      }
+
+      .ant-steps-icon {
+        color: #27516A !important;
+        top: -1px !important;
+      }
+    }
+
+    .ant-steps-item-finish {
+      .ant-steps-item-icon {
+        background-color: #27516A !important;
+        border: 2px solid #27516A !important;
+      }
+
+      .ant-steps-icon {
+        color: #fff !important;
+      }
+    }
+  }
+}
+
+
+.app_progress {
+  padding: 8px 0;
+
+  :global {
+    .ant-steps-item {
+      &-title {
+        color: #121111 !important;
+        font-size: 16px !important;
+
+        &::after {
+          background-color: #CED3D9 !important;
+        }
+      }
+
+      &-active {
+        .ant-steps-item-title {
+          color: #27516A !important;
+        }
+      }
+    }
+  }
+}

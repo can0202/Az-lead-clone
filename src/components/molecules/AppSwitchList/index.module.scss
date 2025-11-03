@@ -1,0 +1,46 @@
+.switch_item {
+  padding: 0 !important;
+
+  &:not(:last-child) {
+    margin-bottom: 12px;
+  }
+
+  :global {
+    .ant-list-item-meta {
+      display: flex;
+      align-items: center !important;
+      justify-content: center;
+      padding: 12px 16px !important;
+      border-radius: 12px;
+      transition: 0.3s ease;
+      border: 1px solid #e0e3e6;
+
+      &:hover,
+      &:focus,
+      &.active {
+        border-color: #6f9be7;
+        cursor: pointer;
+      }
+    }
+
+    .avatar_text {
+      .ant-list-item-meta-avatar {
+        height: 44px;
+        width: 44px;
+        background: #e9eff9;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 500;
+        font-size: 16px;
+        color: #316585;
+        border-radius: 50%;
+      }
+    }
+
+    .ant-list-item-meta-description {
+      font-weight: 400 !important;
+      line-height: 20px !important;
+    }
+  }
+}

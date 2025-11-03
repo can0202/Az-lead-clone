@@ -1,0 +1,12 @@
+.not_permission_card {
+
+
+  :global {
+    background-image: url('../../../../assets/common/layout.svg');
+
+    .ant-card-body {
+      padding: 0;
+
+    }
+  }
+}

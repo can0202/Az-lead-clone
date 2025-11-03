@@ -1,0 +1,176 @@
+// can
+.upload__avatar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  .avatar {
+    position: relative;
+    flex: none;
+
+    &__img {
+      position: relative;
+
+      .ant-image-mask,
+      img {
+        border-radius: 50%;
+      }
+    }
+
+    &__icon {
+      position: absolute;
+      top: 0;
+      right: -9px;
+      opacity: 0;
+      visibility: hidden;
+      transition: 0.2s ease-in-out;
+
+      button {
+        width: 32px;
+        height: 32px;
+      }
+    }
+
+    &:hover {
+      .avatar__icon {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  }
+
+  .ant-upload-wrapper {
+    position: absolute;
+    bottom: 0;
+    left: 58px;
+
+    .ant-upload-list {
+      width: 32px;
+      height: 32px;
+    }
+
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
+  .desc {
+    width: 100%;
+
+    p {
+      color: #6c6868;
+      margin-bottom: 0;
+    }
+
+    &__name {
+      margin-bottom: 8px;
+      line-height: 24px;
+    }
+
+    &__position {
+      border: 1px solid #e0e3e6;
+      border-radius: 8px;
+
+      .ant-col {
+        padding: 8px 12px;
+
+        &:not(:last-child) {
+          border-right: 1px solid #e0e3e6;
+        }
+      }
+
+      span {
+        line-height: 20px;
+        display: block;
+        color: #7c8288;
+        margin-bottom: 4px;
+      }
+
+      label {
+        color: #121111;
+        line-height: 20px;
+      }
+    }
+  }
+
+  .ant-upload {
+    width: auto !important;
+    height: auto !important;
+    border: none !important;
+    border-radius: 50% !important;
+    margin: 0 !important;
+  }
+}
+
+.personal {
+  .ant-form {
+    label {
+      width: 100%;
+
+      &::after {
+        display: none;
+      }
+    }
+
+    button.ant-btn-link {
+      color: #285b7b !important;
+      text-decoration: underline;
+    }
+  }
+}
+
+.tab_info {
+  .ant-tabs-nav {
+    width: 100% !important;
+    margin-bottom: 24px !important;
+    padding: 12px 12px 0 12px !important;
+
+    .ant-tabs-tab {
+      padding: 4px 14px 12px 14px !important;
+      margin: 0 !important;
+
+      &:not(:last-child) {
+        margin-right: 8px !important;
+      }
+
+      .ant-tabs-tab-btn {
+        color: #5e6368 !important;
+      }
+
+      &-active,
+      &:hover {
+        background-color: transparent !important;
+
+        .ant-tabs-tab-btn {
+          color: #27516a !important;
+        }
+
+        .number {
+          background-color: #e9eff9;
+          color: #316585 !important;
+        }
+      }
+    }
+
+    .ant-tabs-ink-bar {
+      background: #316585 !important;
+    }
+  }
+}
+
+.ant-tooltip {
+  .ant-tooltip-inner {
+    background-color: #316585;
+    overflow: auto;
+    max-height: 296px;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+  }
+
+  .ant-tooltip-arrow {
+    &::before {
+      background: #316585;
+    }
+  }
+}

@@ -1,0 +1,52 @@
+.breadcrumb {
+  :global {
+    button {
+      // text-transform: capitalize;
+      color: #000 !important;
+      text-decoration: none !important;
+    }
+
+    ol {
+      flex-wrap: nowrap !important;
+      align-items: center;
+      overflow-x: auto;
+      white-space: nowrap;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+
+      @media (max-width: 767px) {
+        flex-wrap: nowrap;
+        overflow: auto;
+        white-space: nowrap;
+        padding-left: 4px;
+        -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+      }
+    }
+
+    .home {
+      display: flex;
+      height: 40px;
+      width: 40px;
+      background: #fbf0f2;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .ant-breadcrumb-separator {
+      display: flex;
+    }
+
+    .ant-btn-link span {
+      font-size: 14px;
+      color: rgba(0, 0, 0, 0.45);
+      text-align: left;
+    }
+  }
+}

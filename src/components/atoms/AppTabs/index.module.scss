@@ -1,0 +1,57 @@
+.app_tabs {
+  :global {
+    height: 100%;
+
+    .ant-tabs-tab {
+      padding-top: 0;
+
+      .ant-tabs-tab-btn {
+        color: #5E6368;
+        outline: none !important;
+      }
+
+      &:hover {
+        color: #316585 !important;
+      }
+
+      &-active {
+        .number {
+          color: #316585 !important;
+          background-color: #e9eff9;
+        }
+      }
+    }
+
+    .ant-tabs-tab-active .ant-tabs-tab-btn {
+      color: #27516A !important;
+      outline: none;
+    }
+
+    .ant-tabs-ink-bar {
+      background: #316585;
+    }
+
+    .ant-tabs-extra-content {
+      @media screen and (max-width: 767px) {
+        display: none;
+      }
+    }
+
+    .ant-tabs-nav-wrap {
+      @media screen and (max-width: 767px) {
+
+        &::after,
+        &::before {
+          display: none;
+        }
+      }
+    }
+
+
+    .ant-tabs-content-holder,
+    .ant-tabs-tabpane,
+    .ant-tabs-content {
+      height: 100%;
+    }
+  }
+}

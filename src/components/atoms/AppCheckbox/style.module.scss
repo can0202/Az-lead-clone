@@ -1,0 +1,44 @@
+.app_checkbox {
+  :global {
+
+    .ant-checkbox {
+      &:hover {
+        .ant-checkbox-inner {
+          border: 1px solid #215DC4 !important;
+        }
+      }
+    }
+
+    .ant-checkbox-disabled {
+      .ant-checkbox-inner {
+        background-color: #EBEDEF !important;
+        border-color: #CED3D9 !important;
+
+        &::after {
+          border-color: #5E6368 !important;
+        }
+      }
+    }
+  }
+}
+
+.app_checkbox_container {
+  :global {
+    .ant-checkbox-wrapper {
+      &:hover {
+        .ant-checkbox-inner {
+          border: 1px solid #316585 !important;
+        }
+      }
+    }
+
+    .ant-checkbox-wrapper-disabled {
+      &:hover {
+        .ant-checkbox-inner {
+          background-color: #9B9A9A !important;
+          border-color: #ECECEC !important;
+        }
+      }
+    }
+  }
+}

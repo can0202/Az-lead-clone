@@ -1,0 +1,23 @@
+.dashboard_icon {
+  padding: 6px 12px;
+  border-radius: 8px;
+  display: flex;
+  background-color: transparent;
+  align-items: center;
+  gap: 8px;
+  // height: 44px;
+  border: 1px solid transparent;
+  transition: .3s ease;
+  cursor: pointer;
+  color: #FCFCFC;
+
+  // &:hover {
+  //   border-color: #D1132A;
+  //   color: #D1132A;
+
+  //   path {
+  //     stroke: #D1132A;
+  //   }
+  // }
+
+}

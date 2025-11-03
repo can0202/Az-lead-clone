@@ -1,0 +1,33 @@
+.description {
+  padding: 12px 6px 12px 12px;
+  border-radius: 8px;
+  border: 1px solid #ced3d9;
+
+  div {
+    padding-left: 0 !important;
+    padding-bottom: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  :global {
+    .content_editor_customize {
+      margin-bottom: 12px;
+      max-height: 195px;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+      padding-right: 10px !important;
+    }
+  }
+}
+
+.left_content,
+.right_content {
+  overflow: auto;
+  overflow-x: hidden;
+  height: calc(100vh - 177px);
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  @media screen and (max-width: 1200px) {
+    height: 100%;
+  }
+}

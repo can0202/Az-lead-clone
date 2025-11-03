@@ -1,0 +1,28 @@
+.avatar-img-crop {
+
+  .ant-btn {
+    width: auto !important;
+  }
+
+  .ant-btn-primary {
+    color: #ffffff !important;
+    background-color: #316585 !important;
+    border-color: #316585 !important;
+  }
+
+  .ant-btn-default {
+    border-color: #ADC1CE !important;
+    color: #316585 !important;
+  }
+}
+
+.switch-account-modal {
+  .ant-modal-footer {
+
+    .ant-col,
+    button {
+      width: 100% !important;
+      height: 40px !important;
+    }
+  }
+}

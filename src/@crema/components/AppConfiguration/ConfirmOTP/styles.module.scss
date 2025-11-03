@@ -1,0 +1,57 @@
+.countdown_otp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  :global {
+    .ant-statistic-content {
+      display: flex;
+    }
+
+    .ant-statistic-content-value,
+    .ant-btn-link {
+      color: #FF8C1C;
+      font-size: 14px;
+      text-decoration: underline;
+
+      &:hover {
+        color: #FF8C1C !important;
+        text-decoration: underline !important;
+
+        span {
+          color: #FF8C1C !important;
+        }
+      }
+    }
+  }
+}
+
+.confirm_otp {
+  :global {
+    p {
+      margin-bottom: 0;
+    }
+
+    .ant-otp {
+      input {
+        width: 44px;
+        height: 44px;
+        background-color: #fff;
+        border: 1px solid #ADC1CE;
+        box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+        border-radius: 8px;
+        color: #27516A;
+        font-weight: 500;
+        font-size: 20px;
+
+        &.active,
+        &:focus,
+        &:hover {
+          border-color: #ADC1CE;
+          box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05), 0px 0px 0px 4px #D6E0E7;
+        }
+      }
+    }
+  }
+}

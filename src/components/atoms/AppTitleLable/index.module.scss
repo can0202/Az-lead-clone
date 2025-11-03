@@ -1,0 +1,16 @@
+.title_label {
+  :global {
+    background: #EBEDEF;
+    padding: 6px 8px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    label {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 500;
+    }
+  }
+}

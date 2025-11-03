@@ -1,0 +1,75 @@
+.record_info_card {
+  padding: 16px;
+  border-radius: 12px !important;
+  background-color: #F5F5F5;
+  border: 1px solid transparent;
+  transition: .3s;
+  cursor: pointer;
+
+  &:hover {
+    border-color: #83A3B6;
+    background-color: #EAF0F3;
+  }
+
+  :global {
+    .ant-card-head {
+      padding: 0;
+      border-bottom: none;
+      min-height: auto;
+
+      .ant-card-head-wrapper {
+        text-align: center;
+
+        .ant-card-head-title {
+          color: #121111;
+          font-size: 14px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 20px;
+          margin-bottom: 8;
+        }
+      }
+    }
+
+    .ant-card-body {
+      text-align: left;
+      padding: 0;
+    }
+
+    .title {
+      font-size: 16px;
+      margin-bottom: 12px;
+      display: block;
+      text-align: left;
+    }
+
+    button {
+      path {
+        stroke: #316585;
+      }
+    }
+  }
+}
+
+.success {
+  p {
+    color: #119335 !important;
+  }
+}
+
+.error {
+  p {
+    color: #f96419 !important;
+  }
+}
+
+.duplicate {
+  p {
+    color: #17418A !important;
+  }
+}
+
+.active {
+  border-color: #83A3B6;
+  background-color: #EAF0F3;
+}

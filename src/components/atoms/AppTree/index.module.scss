@@ -1,0 +1,36 @@
+.app_tree {
+  :global {
+    .ant-tree-checkbox-checked .ant-tree-checkbox-inner {
+      background-color: #D1132A !important;
+      border-color: #D1132A !important;
+    }
+
+    .ant-tree-checkbox {
+      margin-left: 8px;
+
+      &:hover {
+        .ant-tree-checkbox-inner {
+          border-color: #D1132A !important;
+        }
+      }
+    }
+
+    .ant-tree-checkbox-disabled .ant-tree-checkbox-inner {
+      background-color: #ECECEC !important;
+      border-color: #ECECEC !important;
+    }
+
+    // .ant-tree-switcher_close,
+    // .ant-tree-switcher_open {
+    //   border: 0.5px solid #ECECEC;
+    // }
+
+    .ant-tree-checkbox-indeterminate {
+      .ant-tree-checkbox-inner {
+        &::after {
+          background-color: #D1132A;
+        }
+      }
+    }
+  }
+}

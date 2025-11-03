@@ -1,0 +1,10 @@
+.table_add_employee {
+  height: calc(100% - 42px) !important;
+  :global {
+    .ant-table-body {
+      @media screen and (max-width: 767px) {
+        height: 187px !important;
+      }
+    }
+  }
+}

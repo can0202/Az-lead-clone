@@ -1,0 +1,20 @@
+.customer_status_card {
+  border-radius: 12px !important;
+  height: 100%;
+  background: transparent !important;
+
+  :global {
+    .ant-card-body {
+      padding: 12px;
+    }
+  }
+}
+
+.customer_status_title {
+  :global {
+    p {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+}

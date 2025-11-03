@@ -1,0 +1,53 @@
+.description {
+  padding: 12px 6px 12px 12px;
+  border-radius: 8px;
+  border: 1px solid #ced3d9;
+
+  div {
+    padding-left: 0 !important;
+    padding-bottom: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  :global {
+    .content_editor_customize {
+      margin-bottom: 12px;
+      max-height: 195px;
+      overflow: auto;
+      padding-right: 10px !important;
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+    }
+  }
+}
+
+.header_title {
+  padding: 16px;
+  border-bottom: 1px solid #e0e3e6;
+  height: 60px;
+}
+
+.left_content,
+.right_content {
+  padding: 16px;
+  overflow: auto;
+  overflow-x: hidden;
+  height: calc(100vh - 230px);
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  @media screen and (max-width: 990px) {
+    height: 100%;
+  }
+}
+
+.footer_container {
+  padding: 7px 16px;
+  border-top: 1px solid #e0e3e6;
+  height: 60px;
+  text-align: right;
+
+  :global {
+    .ant-btn {
+      width: auto;
+    }
+  }
+}

@@ -1,0 +1,51 @@
+.checkbox_group {
+  display: flex;
+
+  :global {
+    .ant-checkbox-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      border-radius: 8px;
+      min-width: 48px;
+      color: #121111;
+      margin: 8px 8px 8px 0px;
+      background: rgba(24, 20, 20, 0.06);
+    }
+
+    /* Checked checkbox wrapper */
+    .ant-checkbox-wrapper-checked {
+      background: #316585;
+      color: #FEFEFE;
+    }
+
+    /* Hide the wave effect */
+    .ant-wave-target {
+      display: none !important;
+    }
+  }
+}
+
+.merge_select {
+  width: 100%;
+
+  :global {
+    .ant-select-selector {
+      display: block !important;
+      padding: 8px 0;
+    }
+
+    .ant-select-selection-overflow {
+      position: relative;
+      display: flex;
+      flex: auto;
+      flex-wrap: wrap;
+      max-width: 100%;
+    }
+
+    .ant-select-selection-overflow-item {
+      margin: 2px;
+    }
+  }
+}

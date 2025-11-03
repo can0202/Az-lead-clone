@@ -1,0 +1,14 @@
+.app_not_found {
+  height: calc(100vh - 635px);
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 12px;
+  margin: 12px 0;
+
+  :global {
+    color: #121111;
+  }
+}

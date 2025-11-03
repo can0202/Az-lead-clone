@@ -1,0 +1,22 @@
+// eslint-disable-next-line import/no-extraneous-dependencies
+
+import { getImportedNodeBySource } from '../utils/get-import-node-by-source';
+import { IMPORT_NAME, VISUALLY_HIDDEN_IMPORT, VISUALLY_HIDDEN_SOURCE } from './constants';
+import { getFirstImport } from './utils';
+export default (function (source, node) {
+  return function (fixer) {
+    var fixes = [];
+    var importedNode = getFirstImport(source);
+    var visuallyHiddenNode = getImportedNodeBySource(source, VISUALLY_HIDDEN_SOURCE);
+    if (!importedNode) {
+      return [];
+    }
+    if (visuallyHiddenNode) {
+      fixes.push(fixer.replaceText(node, visuallyHiddenNode.specifiers[0].local.name));
+    } else {
+      fixes.push(fixer.insertTextBefore(importedNode, VISUALLY_HIDDEN_IMPORT));
+      fixes.push(fixer.replaceText(node, IMPORT_NAME));
+    }
+    return fixes;
+  };
+});

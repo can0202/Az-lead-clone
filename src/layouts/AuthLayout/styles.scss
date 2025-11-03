@@ -1,0 +1,380 @@
+.auth {
+  min-height: calc(100vh - 24px);
+  display: flex;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  margin: 12px;
+  border-radius: 20px;
+
+  @media screen and (max-width: 767px) {
+    margin: 0;
+    border-radius: 0;
+    min-height: 100vh;
+  }
+
+  .logo {
+    position: fixed;
+    top: 28px;
+    left: 28px;
+    width: 240px;
+
+    @media screen and (max-width: 767px) {
+      top: 16px;
+      left: 16px;
+    }
+
+    @media screen and (max-width: 768px) {
+      width: 150px;
+    }
+  }
+
+  .form {
+    // width: 440px;
+    margin: 0 auto;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 134px;
+
+  @media screen and (max-width: 1440px) {
+    gap: 60px;
+  }
+
+  @media screen and (max-width: 1024px) {
+    gap: 40px;
+
+    &>.ant-image {
+      width: 120px;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    padding: 10px;
+
+    &>.ant-image {
+      width: 100px;
+    }
+  }
+
+  & &__content {
+    width: 100%;
+    min-height: 0;
+    // overflow: auto;
+    box-shadow:
+      0px 12px 16px -4px rgba(4, 24, 64, 0.08),
+      0px 4px 6px -2px rgba(5, 34, 91, 0.03);
+    border-radius: 20px;
+    background-color: #fcfcfc;
+  }
+}
+
+// LOGIN & REGISTER
+.login {
+  padding: 16px;
+
+  h1 {
+    margin-top: 0;
+    margin-bottom: 0px;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  p {
+    color: #7c8186;
+    font-size: 16px;
+    text-align: center;
+    font-weight: 400;
+    margin-bottom: 0;
+  }
+
+  & .ant-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .app_input {
+      height: 44px;
+    }
+
+    & .login__button {
+      display: flex;
+      gap: 16px;
+      width: 100%;
+
+      button {
+        flex: 1 1 0%;
+        height: 44px;
+      }
+    }
+
+    .ant-btn-link {
+      justify-content: flex-end;
+      text-decoration: none;
+    }
+  }
+
+  & .line {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 12px;
+
+    &__item {
+      flex: 1 1 0%;
+      height: 1px;
+      background-color: #d0d3d9;
+    }
+
+    &>span {
+      color: #7c8186;
+      font-size: 14px;
+    }
+  }
+
+  & &__bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+
+    .ant-image {
+      padding: 10px;
+      border-radius: 9999px;
+      border: 1px solid #d0d3d9;
+      cursor: pointer;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+
+    .login__register {
+      display: flex;
+      gap: 4px;
+
+      p {
+        font-size: 14px;
+        margin: 0;
+        color: #111418;
+      }
+
+      a {
+        color: #ff8c1c;
+        font-size: 14px;
+        text-decoration: underline;
+
+        &:hover {
+          color: #215dc4;
+        }
+      }
+    }
+  }
+}
+
+.info {
+  padding: 16px;
+
+  h1 {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 32px;
+  }
+
+  p {
+    color: #7c8186;
+    text-align: center;
+    margin-bottom: 0 !important;
+  }
+
+  & .ant-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .app_input {
+      height: 44px;
+    }
+
+    & .info__button {
+      display: flex;
+      gap: 16px;
+      width: 100%;
+
+      button {
+        flex: 1 1 0%;
+        height: 44px;
+      }
+    }
+  }
+
+  .info__login {
+    display: flex;
+    gap: 4px;
+    margin-top: 12px;
+    justify-content: center;
+
+    p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .link-otp {
+      color: #ff8c1c;
+      font-size: 14px;
+      cursor: pointer;
+      text-decoration: underline;
+
+      &:hover {
+        opacity: 0.8;
+      }
+    }
+
+    .ant-btn-link {
+      color: #ff8c1c !important;
+    }
+  }
+
+  .change-phone {
+    color: #ff8c1c;
+    font-size: 14px;
+    text-decoration: underline;
+    text-align: center;
+    cursor: pointer;
+    margin-bottom: 0;
+  }
+
+  .otp-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    button {
+      width: 100%;
+      height: 44px;
+    }
+  }
+
+  & .ant-otp-input {
+    width: 44px;
+    height: 44px;
+    width: 44px;
+    height: 44px;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05);
+    background: #fcfcfc;
+    border: 1px solid #9fbcef;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 500;
+    color: #1D3D50;
+  }
+}
+
+.register {
+  .verification_email {
+    text-align: center;
+
+    &__content {
+      padding: 12px;
+      border: 1px dashed #a2a6aa;
+      border-radius: 12px;
+      background-color: #F4F5F6;
+      margin-bottom: 12px;
+
+      h4 {
+        color: #316585;
+      }
+
+      p {
+        font-size: 14px;
+        color: #18191a;
+        word-break: break-word;
+      }
+
+      &__success {
+        h4 {
+          font-size: 24px;
+          font-weight: 600;
+        }
+      }
+    }
+
+    &__cta {
+
+      @media screen and (max-width: 767px) {
+        flex-wrap: nowrap;
+        justify-content: space-between !important;
+      }
+
+      button,
+      a {
+        flex-direction: column;
+        height: auto;
+        line-height: normal;
+        min-height: auto;
+        font-weight: 400;
+        display: flex;
+        padding: 0;
+        gap: 8px;
+        align-items: center;
+        text-decoration: none;
+        min-width: 160px;
+        border: none;
+
+        &:hover {
+          background: transparent !important;
+        }
+
+        @media screen and (max-width: 767px) {
+          min-width: auto;
+        }
+      }
+
+      .refresh {
+        span {
+          color: #f07600;
+        }
+      }
+    }
+
+    &__register {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+
+      p {
+        font-size: 14px;
+        color: #18191a;
+      }
+
+      a {
+        text-decoration: underline;
+        color: #f07600;
+      }
+    }
+  }
+
+  .policy {
+    font-size: 14px;
+    text-align: left;
+    color: #18191a;
+
+    a {
+      text-decoration: underline;
+      color: #316585;
+    }
+  }
+}

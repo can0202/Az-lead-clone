@@ -1,0 +1,23 @@
+.notifications {
+  padding: 12px;
+
+  :global {
+    .ant-form-item-control-input {
+      min-height: auto;
+    }
+
+    .ant-select {
+      height: 36px !important;
+
+      .ant-select-selector {
+        // background: #FCFCFC !important;
+      }
+
+      .ant-select-selection-item {
+        text-align: center;
+        padding-inline-end: 0 !important
+      }
+    }
+
+  }
+}

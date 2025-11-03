@@ -1,0 +1,79 @@
+.app_dragger {
+  height: 120px;
+  background-color: #fff;
+  border-color: #ced3d9;
+  border-radius: 8px;
+  color: #6c6868;
+
+  :global {
+    .ant-upload {
+      background-color: transparent;
+
+      &:hover {
+        border-color: #27516A !important;
+      }
+    }
+
+    .ant-upload-list {
+      display: none;
+    }
+
+    // .ant-upload-disabled {
+    //   background-color: #F5F5F5;
+    // }
+
+    .ant-upload-list-item {
+      height: auto;
+      padding: 8px;
+      border-radius: 8px;
+    }
+
+    .mb-0 {
+      margin-bottom: 0;
+    }
+
+    .upload-text {
+      color: #5e6368;
+      font-family: 'Noto Sans';
+      font-weight: 400;
+      line-height: 20px;
+    }
+  }
+}
+
+.app_dragger_list {
+  border: none;
+
+  :global {
+    .ant-list-item {
+      padding: 8px !important;
+      border-block-end: none;
+      border: 1px solid #e0e3e6 !important;
+      border-radius: 8px;
+
+      &:not(:last-child) {
+        // padding-block-end: 0px !important;
+        margin-block-end: 12px !important;
+      }
+    }
+
+    .ant-list-item-action {
+      li {
+        padding-right: 0 !important;
+      }
+    }
+  }
+}
+
+.app_dragger_list_wrapper {
+  border-radius: 8px;
+  padding: 12px 8px 12px 12px;
+  height: 100%;
+
+  :global {
+    .ant-list {
+      overflow-y: auto;
+      max-height: 130px;
+    }
+  }
+}

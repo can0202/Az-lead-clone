@@ -1,0 +1,30 @@
+.header {
+  padding-bottom: 12px;
+  background-color: transparent;
+}
+
+.header_title {
+  :global {
+    .title {
+      span {
+        font-weight: 500;
+        font-size: 16px;
+      }
+    }
+
+    .number {
+      span {
+        border-radius: 12px;
+        background: #f4f5f6;
+        border: 1px solid #ced3d9;
+        padding: 4px 8px;
+        font-size: 12px;
+        min-width: 37px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  }
+}

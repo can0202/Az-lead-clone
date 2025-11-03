@@ -1,0 +1,56 @@
+.app_search {
+
+  :global {
+    .ant-input-wrapper {
+      border: 0.5px solid #CED3D9;
+      border-radius: 8px;
+      padding: 0 12px;
+
+      &:hover,
+      &:focus,
+      &:focus-within {
+        // border: 0.5px solid #6f9be7;
+        // box-shadow: 0px 0px 0px 0.5px #6f9be7;
+        border: 0.5px solid #83A3B6;
+        box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05), 0px 0px 0px 4px #D6E0E7;
+      }
+
+      .ant-input-affix-wrapper,
+      button {
+        border: none;
+        outline: none;
+        box-shadow: none;
+        border-radius: 8px;
+        padding: 0;
+
+        &:focus-visible {
+          box-shadow: none;
+          outline: none;
+          border: none;
+        }
+      }
+    }
+
+    .ant-input-group-addon {
+      display: none;
+      width: 32px;
+      background: transparent;
+
+      button {
+        display: none;
+
+      }
+    }
+
+
+    .ant-input-affix-wrapper,
+    .ant-input-group-addon button {
+      height: 42px;
+    }
+  }
+}
+
+.ant-input[disabled],
+.ant-select-disabled .ant-select-selector {
+  color: currentColor !important;
+}

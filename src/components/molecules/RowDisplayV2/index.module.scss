@@ -1,0 +1,22 @@
+.divider {
+  border-bottom: .5px dashed #BDBDBD;
+  padding-bottom: 16px;
+}
+
+.basic {
+
+  :global {
+    p {
+      color: #6C6868;
+    }
+
+    .ant-col {
+      display: flex;
+      align-items: center;
+
+      &:first-child {
+        min-width: 200px !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+.upload_file_excel {
+  :global {
+    .ant-upload-list {
+      display: none;
+    }
+
+    .ant-list {
+      border: 1px dashed rgb(206, 211, 217) !important;
+
+      .ant-list-item {
+        padding: 0;
+      }
+    }
+  }
+}
+
+.inventory_import_table {
+  :global {
+    .ant-table-empty {
+      .ant-table-body {
+        overflow-y: hidden !important;
+
+        .ant-table-cell {
+          padding: 0 !important;
+        }
+      }
+    }
+
+    .ant-table-body {
+      height: calc(-630px + 100vh) !important;
+    }
+  }
+}

@@ -1,0 +1,99 @@
+.ant-btn {
+  box-shadow: none !important;
+  width: 120px;
+  padding: 6px 16px;
+  border-radius: 8px;
+  height: 44px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.default {
+  border-color: #ADC1CE !important;
+  color: #316585 !important;
+
+  &:hover {
+    border-color: #316585 !important;
+  }
+}
+
+.primary {
+  background: #316585;
+  color: #fff !important;
+
+  &:hover {
+    background: #285b7b !important;
+  }
+}
+
+.ghost {
+  border: 0.5px solid;
+  background-color: #ffffff;
+  color: #285b7b !important;
+}
+
+.disabled,
+.disabled:hover,
+.disabled:focus,
+.disabled:active {
+  background: #f5f5f5 !important;
+  border-color: #fff !important;
+  color: #9b9a9a !important;
+
+  span {
+    color: #9b9a9a !important;
+  }
+}
+
+.disabled {
+  path {
+    stroke: rgb(172, 168, 168);
+  }
+}
+
+.link {
+  width: unset;
+  color: #316585 !important;
+  text-decoration: none;
+  padding: 0;
+  min-width: unset;
+  height: auto;
+  font-weight: 400;
+  transition: 0.3s ease;
+  border: 0;
+  text-decoration: underline;
+
+  &:hover {
+    color: #316585 !important;
+
+    span {
+      color: #316585;
+    }
+  }
+}
+
+
+.text {
+  border: 0.5px solid #bdbdbd;
+  border-color: 0.5px solid #bdbdbd !important;
+}
+
+.fullwidth {
+  background: #316585;
+
+  &:hover {
+    background-color: #285b7b !important;
+
+    span {
+      color: #fff;
+    }
+  }
+
+  width: 100% !important;
+}

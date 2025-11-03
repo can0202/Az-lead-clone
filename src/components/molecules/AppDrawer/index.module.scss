@@ -1,0 +1,15 @@
+.drawer {
+  :global {
+    .ant-drawer-header {
+      padding: 16px 12px !important;
+    }
+
+    .ant-drawer-title {
+      padding-right: 16px;
+    }
+
+    .ant-drawer-footer {
+      text-align: right;
+    }
+  }
+}

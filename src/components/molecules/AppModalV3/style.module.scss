@@ -1,0 +1,95 @@
+.modal {
+  .content {
+    padding: 0;
+    box-shadow: 1px 4px 12px 4px rgba(34, 33, 33, 0.24);
+  }
+
+  .header {
+    padding: 16px;
+    border-bottom: 0.5px solid #e1e3e5;
+    margin-bottom: 0;
+    height: 60px;
+    display: flex;
+    align-items: center;
+
+    :global {
+      .ant-modal-title {
+        margin-right: 32px;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 500;
+
+        span {
+          font-size: 16px;
+          line-height: 24px;
+          font-weight: 500;
+        }
+
+        @media screen and (max-width: 767px) {
+          font-size: 14px;
+          line-height: 20px;
+
+          p,
+          span {
+            font-size: 14px;
+            line-height: 20px;
+          }
+        }
+      }
+    }
+  }
+
+  .body {
+    padding: 16px;
+    max-height: 700px;
+    overflow: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+  }
+
+  .footer {
+    border-top: 0.5px solid #f0f0f0;
+    margin-top: 0;
+    padding: 8px 16px;
+    height: 60px;
+  }
+}
+
+.full_width {
+  width: 100% !important;
+}
+
+.isFullScreen {
+  // height: 100vh;
+  max-width: 100% !important;
+  width: 100vw !important;
+  padding: 12px;
+
+  @media screen and (max-width: 767px) {
+    padding: 12px;
+    margin: 0 !important;
+  }
+
+  .content {
+    max-height: 100% !important;
+    overflow: hidden !important;
+    border-radius: 12px;
+  }
+
+  .body {
+    max-height: 100% !important;
+    overflow: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+    @media screen and (max-width: 767px) {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.tab_content_full {
+  .body {
+    overflow: hidden !important;
+  }
+}

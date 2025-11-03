@@ -1,0 +1,121 @@
+.custom_tabs {
+  height: 100%;
+
+  @media screen and (max-width: 767px) {
+    // height: calc(100vh - 345px);
+    flex-direction: column;
+    overflow: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+  }
+
+  :global {
+    .ant-tabs-nav {
+      width: 234px;
+      height: 100%;
+      padding: 12px;
+
+      @media screen and (max-width: 767px) {
+        width: 100%;
+        height: auto;
+        border-bottom: 0.5px solid #e1e3e5;
+      }
+    }
+
+    .ant-tabs-content {
+      height: 100%;
+      max-height: 500px;
+
+      .ant-tabs-tabpane {
+        padding-left: 0 !important;
+      }
+    }
+
+    .ant-tabs-tab {
+      padding: 8px !important;
+      margin: 0 0 8px 0 !important;
+      border-radius: 8px;
+      color: #121111 !important;
+
+      &:hover {
+        background-color: #f5f5f5;
+      }
+    }
+
+    .ant-tabs-tab-active {
+      background-color: #eaf0f3;
+    }
+
+    .ant-tabs-tab-btn {
+      color: #121111 !important;
+      text-shadow: none !important;
+
+      .ant-row {
+        align-items: center;
+      }
+    }
+
+    .ant-tabs-ink-bar {
+      background: none;
+    }
+
+    .ant-tabs-tab-disabled {
+      pointer-events: none;
+      padding: 0 !important;
+      color: #6c6868 !important;
+      font-size: 14px;
+
+      &[data-node-key='label-2'] {
+        margin-top: 24px !important;
+
+        @media screen and (max-width: 767px) {
+          margin-top: 0 !important;
+        }
+      }
+
+      .ant-tabs-tab-btn {
+        color: #6c6868 !important;
+      }
+
+      & p {
+        margin: 0;
+      }
+    }
+  }
+}
+
+.app_config_modal {
+  :global {
+    .ant-modal-header {
+      padding: 16px;
+      border-bottom: 0.5px solid #e1e3e5;
+      margin-bottom: 0;
+      height: 60px;
+    }
+
+    .ant-modal-footer {
+      border-top: 0.5px solid #f0f0f0;
+      margin-top: 0;
+      padding: 8px;
+      height: 60px;
+    }
+
+    .ant-modal-content {
+      padding: 0;
+    }
+
+    .config_modal_content {
+      padding: 0 12px 12px 12px;
+    }
+
+    .ant-modal-body {
+      padding: 0 !important;
+      overflow: hidden !important;
+      height: calc(100vh - 347px) !important;
+
+      @media screen and (max-width: 767px) {
+        height: calc(100vh - 220px) !important;
+      }
+    }
+  }
+}

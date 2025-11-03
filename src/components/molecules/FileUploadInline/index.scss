@@ -1,0 +1,13 @@
+.list-item {
+  .delete-button {
+    display: none !important;
+  }
+  &:hover {
+    .delete-button {
+      display: inline-block !important;
+    }
+    .progress-circle {
+      display: none;
+    }
+  }
+}

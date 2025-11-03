@@ -1,0 +1,97 @@
+.commentItem {
+  padding: 0 !important;
+
+  &:last-child {
+    border-block-end: none !important;
+  }
+
+  :global {
+    p {
+      color: #121111 !important;
+      font-size: 13px;
+    }
+
+    .ant-list-item-meta-description {
+      // background: #F5F5F5;
+      // border-radius: 8px;
+      padding: 8px;
+    }
+  }
+}
+
+.top_left {
+  :global {
+    p {
+      margin: 0;
+    }
+
+    span {
+      color: #6C6868;
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+}
+
+.top_right {
+  text-align: right;
+
+  :global {
+    span {
+      color: #6C6868;
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+    svg {
+      path {
+        fill: #121111;
+      }
+    }
+  }
+}
+
+.bottom {
+  :global {
+    .bottom_right {
+      text-align: right;
+
+      button {
+        border: none !important;
+        padding: 0 !important;
+        background-color: transparent !important;
+        min-width: auto !important;
+        height: auto !important;
+      }
+
+      svg {
+        display: flex;
+        cursor: pointer;
+      }
+    }
+
+    .content {
+      p {
+        font-weight: 400;
+        margin-bottom: 0;
+      }
+
+      &__post {
+        overflow: hidden;
+        max-height: 60px;
+
+        &.active {
+          max-height: 100%;
+        }
+      }
+
+      .overview_more {
+        text-align: right;
+        color: #d1132a;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+    }
+  }
+}

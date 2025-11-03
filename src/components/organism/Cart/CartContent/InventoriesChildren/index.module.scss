@@ -1,0 +1,38 @@
+.cart_content_children_card {
+  border-radius: 8px !important;
+  transition: .3s ease;
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  }
+
+  :global {
+    .ant-card-body {
+      padding: 12px;
+    }
+  }
+}
+
+.cart_content_children_card_name {
+  :global {
+    .modal_label_title {
+      background: transparent;
+      padding: 0;
+    }
+
+    label {
+      font-size: 14px;
+      line-height: 20px;
+      max-width: 300px;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+}
+
+.card_container {
+  gap: 4px;
+  padding: 12px 0;
+}

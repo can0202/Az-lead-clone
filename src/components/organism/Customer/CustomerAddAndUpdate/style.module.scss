@@ -1,0 +1,33 @@
+.add_info {
+  :global {
+    .ant-table-empty {
+      table {
+        table-layout: inherit !important;
+      }
+    }
+  }
+}
+
+.left_content {
+  overflow: auto;
+  overflow-x: hidden;
+  height: calc(100vh - 180px);
+  padding: 8px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  @media screen and (max-width: 1200px) {
+    height: 100%;
+  }
+}
+
+.right_content {
+  overflow: auto;
+  height: calc(100vh - 180px);
+  padding: 8px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  @media screen and (max-width: 1200px) {
+    height: 100%;
+    overflow: hidden;
+  }
+}

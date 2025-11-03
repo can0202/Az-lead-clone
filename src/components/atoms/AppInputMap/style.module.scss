@@ -1,0 +1,25 @@
+.app_input {
+  height: 44px;
+  border-radius: 8px;
+  border-color: #BDBDBD;
+
+  &.ant-input-status-error {
+    border-color: #ff4d4f !important;
+  }
+
+  &:focus,
+  &:hover,
+  &:focus-within {
+    // border: 0.5px solid #6f9be7 !important;
+    // box-shadow: 0px 0px 0px 0.5px #6f9be7 !important;
+    border: 0.5px solid #83A3B6 !important;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05), 0px 0px 0px 4px #D6E0E7;
+  }
+}
+
+
+
+.ant-input[disabled],
+.ant-select-disabled .ant-select-selector {
+  color: currentColor !important;
+}

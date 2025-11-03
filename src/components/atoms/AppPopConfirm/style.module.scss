@@ -1,0 +1,60 @@
+.app_popconfirm {
+
+  :global {
+    button {
+      height: 36px;
+      border: 1px solid #CED3D9;
+      padding: 8px;
+
+      svg {
+        flex: none;
+      }
+    }
+
+
+    .ant-btn-default {
+      padding: 8px 12px !important;
+      background-color: unset;
+      border-radius: 8px;
+      border: none;
+      min-width: 110px;
+      color: #fcfcfc !important;
+      font-weight: 400;
+      border: unset;
+      height: 44px;
+
+      &:hover {
+        background-color: unset !important;
+      }
+
+      .ant-popconfirm-title {
+        button {
+          width: 48px;
+          height: 48px;
+        }
+      }
+    }
+  }
+}
+
+
+.filter_button {
+  display: flex;
+  position: relative;
+}
+
+.dot {
+  position: absolute;
+  background-color: #316585;
+  height: 8px;
+  width: 8px !important;
+  right: 0;
+  top: 0;
+  border-radius: 50%;
+}
+
+.app_popconfirm_custom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

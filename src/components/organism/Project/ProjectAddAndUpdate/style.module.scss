@@ -1,0 +1,21 @@
+.left_content {
+  overflow: auto;
+  overflow-x: hidden;
+  height: calc(100vh - 310px);
+  padding-right: 8px;
+
+  @media screen and (max-width: 1200px) {
+    height: 100% !important;
+  }
+}
+
+.right_content {
+  overflow: auto;
+  height: calc(100vh - 310px);
+  padding-right: 8px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  @media screen and (max-width: 1200px) {
+    height: 100% !important;
+  }
+}

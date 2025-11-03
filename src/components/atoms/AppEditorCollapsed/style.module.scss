@@ -1,0 +1,17 @@
+.comment {
+  width: 100%;
+
+  :global {
+    .comment_add {
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: #316585;
+
+      path {
+        fill: #316585;
+      }
+    }
+  }
+}

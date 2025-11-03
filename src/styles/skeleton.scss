@@ -1,0 +1,23 @@
+.ant-skeleton-title {
+  margin-block-start: 5px !important
+}
+
+.ant-skeleton-paragraph {
+  margin-block-start: 12px !important;
+
+  li {
+    margin-block-start: 12px !important;
+  }
+}
+
+.skeleton {
+  background: linear-gradient(90deg,
+      rgba(0, 0, 0, 0.06) 25%,
+      rgba(0, 0, 0, 0.15) 37%,
+      rgba(0, 0, 0, 0.06) 63%);
+  background-size: 400% 100%;
+  animation-name: skeletonloading;
+  animation-duration: 1.4s;
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+}

@@ -1,0 +1,52 @@
+.avatar_card_container {
+  max-height: 300px;
+  overflow: auto;
+  overflow-x: hidden;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+}
+
+.avatar_card_list {
+  :global {
+    .ant-list-item-meta {
+      display: flex !important;
+      align-items: center !important;
+    }
+
+    .ant-list-item-meta-avatar {
+      margin-inline-end: 8px !important;
+    }
+
+    .ant-list-item-meta-description {
+      div {
+        color: #6c6868;
+        font-size: 12px;
+        font-weight: 400;
+      }
+    }
+
+    .ant-list-item {
+      padding: 0;
+      padding-bottom: 8px;
+
+      h4 {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    .ant-list-item-meta-content {
+      width: 100% !important;
+    }
+  }
+}
+
+.avatar_card_col {
+  &:not(:last-child) {
+    border-bottom: 0.5px solid #bdbdbd;
+  }
+
+  .ant-typography-secondary {
+    font-size: 12px !important;
+    line-height: 16px;
+    font-weight: 400;
+  }
+}

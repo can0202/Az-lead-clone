@@ -1,0 +1,38 @@
+.slick-arrow {
+
+  &::before,
+  &::after {
+    display: none !important;
+  }
+}
+
+.slick-list {
+  padding: 10px !important;
+}
+
+.slick-slider {
+  .arrows {
+    background-color: white;
+    z-index: 10;
+    width: 36px;
+    height: 36px;
+    border: 0.5px solid #bdbdbd;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #121111;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  .arrows-next {
+    right: 0;
+  }
+}

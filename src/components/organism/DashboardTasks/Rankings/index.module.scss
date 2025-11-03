@@ -1,0 +1,35 @@
+.rankings_card {
+  height: 72px;
+  background-color: #fffffff2;
+  backdrop-filter: blur(8px);
+  border-radius: 12px !important;
+  height: 100%;
+
+  :global {
+    .ant-card-body {
+      padding: 12px;
+    }
+
+    .ant-select-prefix {
+      display: flex !important;
+    }
+  }
+}
+
+.table_rankings {
+  :global {
+    .ant-table-body {
+      max-height: none !important;
+
+      @media screen and (max-width: 767px) {
+        max-height: calc(-500px + 100vh) !important;
+      }
+    }
+  }
+}
+
+.select {
+  @media screen and (max-width: 767px) {
+    display: none;
+  }
+}

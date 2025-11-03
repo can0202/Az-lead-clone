@@ -1,0 +1,49 @@
+.avatar_group_load_more {
+  :global {
+    .ant-list-items {
+      max-height: 300px;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+    }
+
+    .ant-list-item {
+      padding: 0 !important;
+      padding-top: 8px !important;
+
+      border-block-end: 0.5px solid #bdbdbd;
+    }
+
+    .ant-list-item-meta-avatar {
+      margin-inline-end: 8px;
+    }
+
+    .ant-list-item-meta {
+      display: flex !important;
+      align-items: center !important;
+    }
+
+    .ant-list-item-meta-content {
+      width: 100% !important;
+    }
+
+    .ant-list-item-meta-title {
+      margin: 0 !important;
+    }
+
+    .ant-spin-nested-loading {
+      max-height: 400px;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+    }
+  }
+}
+
+.avatar_group {
+  :global {
+    .col_num {
+      // padding: 8px;
+      padding-bottom: 8px;
+      border-bottom: 0.5px solid #bdbdbd;
+    }
+  }
+}

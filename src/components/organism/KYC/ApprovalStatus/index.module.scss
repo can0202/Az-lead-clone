@@ -1,0 +1,60 @@
+.approval_status_container {
+  max-width: 688px;
+  width: 100%;
+  padding: 16px 6px 16px 16px;
+  text-align: center;
+  // max-height: calc(100vh - 350px);
+  // overflow: auto;
+
+  @media screen and (max-width: 1440px) {
+    gap: 12px !important;
+  }
+}
+
+.approval_status_content {
+  max-height: calc(100vh - 350px);
+  overflow: auto;
+  padding-right: 10px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+}
+
+.title_wrapper {
+  text-align: center;
+}
+
+.register_info_card {
+  border: 1px solid #ced3d9;
+  padding: 16px;
+
+  .title {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #121111;
+  }
+
+  :global {
+    .ant-card-body {
+      padding: 0;
+    }
+  }
+}
+
+.error_card {
+  padding: 16px;
+  border: 1px solid #d92938;
+  text-align: left;
+
+  :global {
+    .ant-card-body {
+      padding: 0;
+    }
+  }
+}
+
+.approval_status_image {
+  @media screen and (max-width: 1440px) {
+    width: 160px !important;
+    height: 160px !important;
+  }
+}

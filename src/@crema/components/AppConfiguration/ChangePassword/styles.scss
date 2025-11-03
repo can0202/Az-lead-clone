@@ -1,0 +1,32 @@
+.change_password {
+
+  .ant-form-item {
+    margin-bottom: 12px !important;
+  }
+}
+
+.note {
+  background-color: #EAF0F3;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #83A3B6;
+
+  h3 {
+    font-size: 16px;
+    line-height: 24px;
+    color: #121111;
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+
+  ul {
+    padding-left: 20px;
+    list-style: disc;
+  }
+
+  span,
+  li {
+    font-size: 14px;
+    color: #121111;
+  }
+}

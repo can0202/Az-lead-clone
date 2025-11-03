@@ -1,0 +1,32 @@
+.employee_approval_space {
+  width: 100%;
+
+  :global {
+    .ant-space-item {
+      padding-bottom: 8px;
+      border-bottom: 1px dashed #bdbdbd;
+    }
+  }
+}
+
+.employee_approval_card {
+  .image_wrap {
+    margin-top: 4px;
+
+    img {
+      height: 122px;
+    }
+  }
+}
+
+.label {
+  color: #5e6368;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.image {
+  border: 1px solid #bdbdbd;
+  border-radius: 8px;
+}

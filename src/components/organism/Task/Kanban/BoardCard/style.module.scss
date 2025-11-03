@@ -1,0 +1,104 @@
+.board_card {
+  box-shadow: none !important;
+  border: 1px solid #ced3d9;
+  border-radius: 12px !important;
+  cursor: grab !important;
+  background: #FCFCFC !important;
+  transition: 0.3s ease;
+  // width: 100% !important;
+
+  &:hover {
+    background-color: #F4F5F6 !important;
+
+    .action {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  :global {
+    .ant-card-head {
+      padding: 8px 12px;
+      min-height: 48px;
+    }
+
+    .ant-card-body {
+      padding: 12px;
+    }
+  }
+}
+
+.card_info {
+  min-height: 130px;
+  max-height: 130px;
+}
+
+.isExpired {
+  background-color: #FFEBED !important;
+  border: 1px dashed #E87F88 !important;
+}
+
+.description {
+  line-height: 20px;
+  word-break: break-all;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -moz-box-orient: vertical;
+  -ms-box-orient: vertical;
+  box-orient: vertical;
+  -webkit-line-clamp: 2;
+  -moz-line-clamp: 2;
+  -ms-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.title {
+  p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 234px;
+    max-height: 20px;
+  }
+}
+
+.action {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .3s ease;
+
+  svg,
+  img {
+    cursor: pointer;
+    font-size: 22px;
+    display: flex;
+    border-radius: 4px;
+    transition: 0.3s ease;
+  }
+}
+
+.time {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  max-height: 20px;
+}
+
+.divider {
+  padding: 0;
+  margin: 0;
+}
+
+.level p {
+  // white-space: nowrap;
+  // width: 100px;
+  // max-width: 100%;
+  // overflow: hidden;
+  // text-overflow: ellipsis;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}

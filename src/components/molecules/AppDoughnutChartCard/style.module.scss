@@ -1,0 +1,68 @@
+.doughnut_chart {
+
+  :global {
+    .ant-card-body {
+      height: 100%;
+    }
+
+    .ant-select {
+      padding: 0;
+      height: 28px;
+    }
+
+    .app_select_wrapper {
+      min-width: 50%;
+    }
+
+    .ant-select-selector {
+      padding: 4px 10px !important;
+      background: #EBEDEF !important;
+      border-radius: 100px !important;
+    }
+
+    .ant-select-selection-placeholder {
+      color: #121111 !important;
+    }
+
+    .ant-select {
+      z-index: 1;
+    }
+  }
+
+
+}
+
+.doughnut_chart_header {
+  flex-wrap: wrap;
+
+  :global {
+    p {
+      flex: none;
+    }
+  }
+}
+
+.doughnut_chart_title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  :global {
+    @media screen and (max-width: 767px) {
+
+      p {
+        font-size: 14px;
+        line-height: 20px;
+      }
+
+      .ant-select {
+        width: 85px !important;
+      }
+    }
+  }
+
+}
+
+.doughnut_chart_total {
+  text-align: right;
+}

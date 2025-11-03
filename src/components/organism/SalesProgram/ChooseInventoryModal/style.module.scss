@@ -1,0 +1,8 @@
+.table_choose_inventory {
+
+  :global {
+    .ant-table {
+      height: calc(100% - 102px);
+    }
+  }
+}

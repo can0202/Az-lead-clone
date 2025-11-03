@@ -1,0 +1,26 @@
+.real_estate_growth_card {
+  height: 100%;
+}
+
+.doughnut_chart_header {
+  flex-wrap: wrap;
+}
+
+.doughnut_chart_title {
+  :global {
+    @media screen and (max-width: 767px) {
+      p {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+  }
+}
+
+.doughnut_chart_total {
+  text-align: right;
+
+  @media screen and (max-width: 767px) {
+    text-align: left;
+  }
+}

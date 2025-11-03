@@ -1,0 +1,59 @@
+.app_drop_zone {
+  display: block !important;
+  order: 1;
+
+  :global {
+    .ant-upload-list {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .ant-upload-list-item-container {
+      box-sizing: border-box;
+      order: 1;
+      height: 128px !important;
+      width: 100% !important;
+    }
+
+    .ant-upload-list-item-container:last-child {
+      margin-right: 0 !important;
+    }
+
+    .ant-upload-select,
+    .ant-upload-list-item-container {
+      height: auto !important;
+    }
+
+    .ant-upload.ant-upload-select {
+      width: 100% !important;
+      flex: 0 0 100%;
+      padding: 24px;
+      margin-right: 0 !important;
+      background-color: transparent !important;
+
+      &.ant-upload-disabled {
+        background-color: #F4F5F6 !important;
+      }
+    }
+
+
+
+    .ant-upload-list-item {
+      height: auto;
+      padding: 8px;
+      border-radius: 8px;
+    }
+  }
+}
+
+.note_wrapper {
+  text-align: center;
+}
+
+.note_title {
+  margin: 8px 0 0 0;
+}
+
+.note_description {
+  margin: 0;
+}

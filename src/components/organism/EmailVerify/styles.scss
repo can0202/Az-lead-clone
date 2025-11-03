@@ -1,0 +1,38 @@
+.verify-email {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  width: 400px;
+
+  @media screen and (max-width: 767px) {
+    width: 100%;
+  }
+
+  &__content {
+    border: 1px dashed #a2a6aa;
+    background-color: #F4F5F6;
+    border-radius: 12px;
+    padding: 12px;
+    width: 100%;
+    text-align: center;
+
+    &>h4 {
+      margin-bottom: 12px;
+      font-size: 16px;
+      color: #1D3D50;
+      // color: #17418a;
+      font-weight: 500;
+    }
+
+    &>span {
+      color: #18191a;
+      font-size: 14px;
+    }
+  }
+
+  & button {
+    height: 44px;
+  }
+}

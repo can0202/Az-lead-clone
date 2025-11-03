@@ -1,0 +1,40 @@
+// .filter-ant-tooltip {
+//   .ant-tooltip-inner {
+//     padding: 8px 12px;
+//     background-color: #FEFEFE !important;
+//     color: #121111 !important;
+//   }
+
+//   .ant-tooltip-arrow:before {
+//     background: #FEFEFE !important;
+//   }
+// }
+
+.inventory-tooltip {
+  .ant-tooltip-inner {
+    background: #F5F5F5;
+    color: #121111;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 18px;
+  }
+
+  .ant-tooltip-arrow:before {
+    background: #F5F5F5;
+  }
+}
+
+.ant-tooltip-content {
+  // max-height: 300px;
+  // overflow: auto;
+  // overflow-x: hidden;
+  // overflow: hidden;
+  // text-overflow: ellipsis;
+  // display: -webkit-box;
+  // -webkit-box-orient: vertical;
+  // -webkit-line-clamp: 10;
+}
+
+.ant-form-item-tooltip {
+  cursor: auto !important;
+}

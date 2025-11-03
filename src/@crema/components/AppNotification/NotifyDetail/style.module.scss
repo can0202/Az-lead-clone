@@ -1,0 +1,111 @@
+.readAll {
+  color: #D1132A !important;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 6px;
+}
+
+.deleteAll {
+  color: #D1132A !important;
+}
+
+.actionDelete {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px;
+}
+
+.menu {
+  height: 600px;
+  border-right: 1px solid #f0f0f0;
+}
+
+.content {
+  margin-left: 8.5px;
+}
+
+.header_content {
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  gap: 18px;
+}
+
+.modal {
+  @media screen and (max-width: 1200px) {
+    width: 100%;
+  }
+}
+
+.readAll {
+  color: #D1132A !important;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 6px;
+}
+
+.deleteAll {
+  color: #D1132A !important;
+}
+
+.actionDelete {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px;
+}
+
+.menu {
+  height: 600px;
+  border-right: 1px solid #f0f0f0;
+}
+
+.content {
+  margin-left: 8.5px;
+}
+
+.header_content {
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  gap: 18px;
+}
+
+.modal {
+  @media screen and (max-width: 1200px) {
+    width: 100%;
+  }
+}
+
+.custom_tabs {
+  :global {
+    .ant-tabs-tab {
+      padding-top: 8px;
+      padding-bottom: 8px;
+
+      &:hover {
+        color: #D1132A !important;
+        background-color: #ECECEC;
+      }
+    }
+
+    .ant-tabs-tab-active {
+      background-color: #F5F5F5;
+      border-radius: 8px;
+
+      .ant-tabs-tab-btn {
+        color: #D1132A !important;
+        background-color: #F5F5F5;
+      }
+    }
+
+    .ant-tabs-ink-bar {
+      background: #D1132A;
+    }
+  }
+}

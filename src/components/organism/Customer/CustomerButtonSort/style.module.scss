@@ -1,0 +1,38 @@
+.customer_button_sort {
+  :global {
+    .ant-select {
+      height: 44px;
+    }
+
+    .ant-select-selector {
+      border: unset !important;
+      border: none !important;
+      background: transparent !important;
+
+      &:hover,
+      &:focus,
+      &:focus-within {
+        border: none !important;
+        box-shadow: none !important;
+      }
+
+      .ant-select-selection-item {
+        color: #FCFCFC;
+      }
+
+      .ant-select-prefix {
+        width: 20px;
+        height: 20px;
+      }
+    }
+
+    .ant-select-arrow {
+      // left: 11px;
+      right: 0;
+    }
+
+    .ant-select-selection-placeholder {
+      padding-inline-start: 18px
+    }
+  }
+}

@@ -1,0 +1,35 @@
+.upload_container {
+  width: 100%;
+}
+
+.upload_note_card {
+  border-radius: 12px;
+  border: 1px solid #83A3B6;
+  background: #EAF0F3;
+  width: 100%;
+
+  .upload_note_list {
+    :global {
+      .ant-list-item {
+        border: none;
+        padding: 0;
+      }
+    }
+  }
+}
+
+.upload_drop_zone {
+  width: 100%;
+}
+
+.note_wrapper {
+  text-align: center;
+}
+
+.note_title {
+  margin: 8px 0 0 0;
+}
+
+.note_description {
+  margin: 0;
+}

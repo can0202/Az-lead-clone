@@ -1,0 +1,42 @@
+.app_acties_tab {
+  position: relative;
+
+  :global {
+    .ant-tabs-tab {
+      padding-top: 0;
+      padding-bottom: 16px;
+
+      &:hover {
+        color: #316585 !important;
+      }
+    }
+
+    .ant-tabs-tab-active {
+      .ant-tabs-tab-btn {
+        color: #27516A !important;
+      }
+    }
+
+    .ant-tabs-ink-bar {
+      background: #316585;
+    }
+  }
+}
+
+.infiniteScroll {
+  max-height: 100%;
+  overflow: hidden !important;
+
+  :global {
+    p {
+      margin-bottom: 0;
+    }
+
+    .ant-list-items {
+      li:not(:last-child) {
+        margin-bottom: 16px;
+        padding-bottom: 16px !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.description {
+  padding: 12px 8px 12px 12px;
+  border-radius: 8px;
+  border: 1px solid #CED3D9;
+
+  :global {
+    .ant-row {
+      padding-right: 8px;
+      max-height: 120px;
+      overflow-y: scroll;
+    }
+  }
+}

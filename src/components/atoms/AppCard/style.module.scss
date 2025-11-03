@@ -1,0 +1,19 @@
+.card {
+  border-color: #ced3d9;
+  background: rgba(255, 255, 255, 0.95) !important;
+
+  &:not(:last-child) {
+    margin-bottom: 16px;
+  }
+
+  :global {
+    .ant-card-body {
+      padding: 12px;
+      border-radius: 12px;
+    }
+
+    .ant-card-actions {
+      padding: 0 16px;
+    }
+  }
+}

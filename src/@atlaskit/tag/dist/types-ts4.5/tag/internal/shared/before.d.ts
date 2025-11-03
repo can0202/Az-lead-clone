@@ -1,0 +1,9 @@
+/** @jsxRuntime classic */
+/** @jsx jsx */
+import { ReactNode } from 'react';
+import { jsx } from '@emotion/react';
+interface BeforeProps {
+    elemBefore?: ReactNode;
+}
+declare const Before: ({ elemBefore }: BeforeProps) => jsx.JSX.Element | null;
+export default Before;

@@ -1,0 +1,39 @@
+.btn_style {
+  width: 100% !important;
+  height: 100% !important;
+  border: 1px solid #ECECEC !important;
+  border-radius: 12px !important;
+  display: block !important;
+
+  :global {
+    .label {
+      color: #6C6868;
+      display: block;
+      margin-top: 8px;
+      font-weight: 400;
+    }
+
+
+  }
+}
+
+
+.settings_display {
+  padding: 12px;
+  height: calc(100vh - 350px);
+  overflow-y: auto;
+
+  @media screen and (max-width: 767px) {
+    height: auto;
+    overflow: hidden;
+  }
+
+  :global {
+    .ant-checkbox-inner {
+      height: 20px !important;
+      width: 20px !important;
+      border-radius: 50%;
+      border: none !important;
+    }
+  }
+}

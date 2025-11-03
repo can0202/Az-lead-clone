@@ -1,0 +1,26 @@
+.action_container {
+  position: relative;
+  z-index: 999;
+  pointer-events: auto;
+
+  :global {
+    svg {
+      &:hover {
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+.disabled {
+  opacity: 0.3;
+  cursor: not-allowed !important;
+
+  :global {
+    svg {
+      &:hover {
+        cursor: not-allowed !important;
+      }
+    }
+  }
+}

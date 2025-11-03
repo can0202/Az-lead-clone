@@ -1,0 +1,84 @@
+.employees_item {
+  :global {
+    .ant-list-items {
+      border: 0.5px solid #BDBDBD;
+      padding: 16px;
+      border-radius: 12px;
+
+      .ant-list-item {
+        padding: 0;
+        position: relative;
+      }
+
+      .ant-list-item-meta-avatar {
+        margin-inline-end: 8px !important
+      }
+
+      .ant-list-item-meta {
+        margin: 0 !important;
+        align-items: center;
+
+        p {
+          margin: 0 !important;
+        }
+      }
+
+      .ant-list-item-meta-title {
+        margin-bottom: 4px !important;
+      }
+
+      .ant-list-item-meta-description {
+        color: #6C6868 !important;
+
+        span {
+          position: relative;
+          display: inline-block;
+          padding-left: 20px;
+
+          &::before {
+            content: "";
+            height: 5px;
+            width: 5px;
+            background-color: #BDBDBD;
+            border-radius: 50%;
+            position: absolute;
+            left: 8px;
+            top: 8px;
+          }
+        }
+      }
+
+      p {
+        line-height: 16px;
+      }
+    }
+  }
+}
+
+.employees_item_checkbox {
+  padding: 0 !important;
+  position: absolute;
+  right: 0;
+}
+
+.employees_item_status {
+  border-top: 0.5px dashed #BDBDBD;
+  padding-top: 8px;
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.radio_group {
+  width: 100%;
+  // display: flex;
+}
+
+.icon {
+  display: block;
+}
+
+.icon_checked {
+  display: block;
+  color: #D1132A;
+}

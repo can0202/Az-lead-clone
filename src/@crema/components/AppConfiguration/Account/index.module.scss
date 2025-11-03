@@ -1,0 +1,70 @@
+.radio_group {
+  :global {
+    width: 100%;
+
+    .ant-checkbox-wrapper {
+      border: 1px solid #CED3D9;
+      border-radius: 12px;
+      padding: 12px;
+      position: relative;
+      background-color: #FCFCFC;
+      transition: .3s ease;
+
+      &:hover {
+        border-color: #83A3B6;
+        box-shadow: 0px 0px 0px 2px #FCFCFC, 0px 0px 0px 4px #D6E0E7;
+
+        .ant-checkbox-inner {
+          border-color: #316585;
+        }
+      }
+
+      .ant-checkbox-inner {
+        height: 20px;
+        width: 20px;
+      }
+    }
+
+    .ant-checkbox-wrapper-checked {
+      border-color: #316585;
+      box-shadow: 0px 0px 0px 2px #FCFCFC, 0px 0px 0px 4px #D6E0E7;
+    }
+
+    .ant-checkbox {
+      position: absolute;
+      right: 12px;
+      top: 12px;
+      z-index: 100;
+
+      .ant-checkbox-inner {
+        border-radius: 50%;
+        border-color: #9FA6AD;
+      }
+    }
+
+    .ant-checkbox+* {
+      display: block;
+      padding: 0;
+      overflow: hidden;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+  }
+}
+
+.account {
+  padding: 12px;
+  height: calc(100vh - 350px);
+  overflow-y: auto;
+
+  @media screen and (max-width: 767px) {
+    height: auto;
+    overflow: hidden;
+  }
+
+  :global {
+    .ant-card {
+      background: transparent !important;
+    }
+  }
+}

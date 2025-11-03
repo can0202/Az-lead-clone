@@ -1,0 +1,5 @@
+.react-kanban-column-paging>div {
+    &:nth-child(2) {
+        max-height: calc(100vh - 292px) !important;
+    }
+}

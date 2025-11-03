@@ -1,0 +1,7 @@
+.editable_form_item {
+  :global {
+    .ant-form-item-control-input {
+      min-height: 0 !important;
+    }
+  }
+}

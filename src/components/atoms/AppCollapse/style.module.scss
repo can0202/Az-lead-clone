@@ -1,0 +1,41 @@
+.app_collapse {
+  background-color: transparent;
+
+  :global {
+    .ant-collapse-content-box {
+      padding: 0;
+      padding-top: 0 !important;
+    }
+
+    .ant-collapse-item {
+      border: none;
+    }
+
+    .ant-collapse-header {
+      padding: 0px !important;
+      margin-bottom: 24px;
+      align-items: center !important;
+    }
+
+    .ant-collapse-header-text {
+      font-size: 16px;
+      line-height: 24px;
+      font-weight: 500;
+      color: #121111;
+    }
+
+    .ant-collapse-expand-icon {
+      width: 22px;
+      border: 1px solid;
+      padding: 0 !important;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      margin-inline-end: 12px;
+    }
+
+    .ant-collapse-content-box {
+      padding: 0 !important;
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.app_loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 999999;
+
+  :global {
+    .ant-spin-dot-item {
+      background-color: #316585 !important;
+    }
+
+    path {
+      fill: #316585 !important;
+    }
+  }
+}

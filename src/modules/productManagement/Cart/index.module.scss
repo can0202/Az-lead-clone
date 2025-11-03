@@ -1,0 +1,7 @@
+.cart_content {
+  :global {
+    height: calc(100% - 288px);
+    overflow: auto;
+    -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+  }
+}

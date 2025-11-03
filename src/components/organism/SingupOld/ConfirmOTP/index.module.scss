@@ -1,0 +1,17 @@
+.countdown_otp {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  :global {
+    .ant-statistic-content {
+      display: flex;
+    }
+
+    .ant-statistic-content-value {
+      color: #D1132A;
+      font-size: 14px;
+    }
+  }
+}

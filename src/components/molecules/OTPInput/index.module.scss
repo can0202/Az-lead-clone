@@ -1,0 +1,33 @@
+.otpInput {
+  :global {
+    margin: 0 !important;
+
+    input {
+      font-size: 24px;
+      text-align: center;
+      padding: 0;
+      height: 44px;
+      width: 44px;
+      border-radius: 8px;
+      color: #1C4FA7;
+      font-weight: 500;
+
+
+      &:active,
+      &:hover,
+      &:focus {
+        border: 0.5px solid #1C4FA7;
+        // background: @component-background;
+      }
+    }
+
+    .form-btn-field {
+      margin-top: 1rem;
+    }
+
+    .ant-form-item-explain {
+      display: none;
+    }
+  }
+
+}

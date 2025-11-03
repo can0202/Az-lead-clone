@@ -1,0 +1,37 @@
+.rangepicker_default {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border-color: #CED3D9;
+  height: 44px;
+
+
+  &:focus-within,
+  &:hover,
+  &:focus {
+    border: 0.5px solid #83A3B6;
+    box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05), 0px 0px 0px 4px #D6E0E7 !important;
+  }
+
+  :global {
+    .anticon-swap-right {
+      display: none;
+    }
+
+    .ant-picker-separator::after {
+      content: '';
+      width: 12px;
+      font-weight: 500;
+      display: block;
+      background: #BDBDBD;
+      height: 1.5px;
+      position: absolute;
+      top: 7px;
+      margin: auto;
+    }
+
+    .ant-picker-active-bar {
+      background-color: #215dc4;
+    }
+  }
+}

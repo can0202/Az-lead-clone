@@ -1,0 +1,11 @@
+.slider {
+  :global {
+    .ant-slider-track {
+      background: #316585 !important;
+    }
+
+    .ant-slider-handle::after {
+      box-shadow: 0 0 0 2px #316585 !important;
+    }
+  }
+}

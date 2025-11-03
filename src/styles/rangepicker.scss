@@ -1,0 +1,52 @@
+.hidden_year {
+  .ant-picker-header {
+
+    .ant-picker-year-btn,
+    .ant-picker-header-super-next-btn,
+    .ant-picker-header-super-prev-btn {
+      display: none !important;
+    }
+  }
+}
+
+.ant-picker {
+  border-color: #CED3D9;
+}
+
+.ant-picker-cell-inner {
+  border-radius: 50% !important;
+
+  &::before {
+    border-color: #316585 !important;
+    border-radius: 50% !important;
+  }
+}
+
+.ant-picker-footer {
+  button {
+    background-color: #316585 !important;
+    color: #fff !important;
+  }
+
+  .ant-picker-now-btn {
+    color: #316585 !important;
+  }
+}
+
+.ant-picker-cell-selected .ant-picker-cell-inner {
+  background: #316585 !important;
+
+  &::before {
+    border-color: #316585 !important;
+  }
+}
+
+.ant-picker-status-error {
+  box-shadow: 0px 0px 0px 0.5px #e2969f !important;
+}
+
+.ant-picker-ok {
+  button:disabled {
+    background-color: #BDBDBD !important;
+  }
+}

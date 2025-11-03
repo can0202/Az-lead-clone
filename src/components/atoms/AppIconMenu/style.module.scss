@@ -1,0 +1,21 @@
+.default {
+  height: 36px;
+  width: 36px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  border: .5px solid #E12B41;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.active {
+  background-color: #D1132A;
+
+  :global {
+    path {
+      stroke: #fff;
+    }
+  }
+}

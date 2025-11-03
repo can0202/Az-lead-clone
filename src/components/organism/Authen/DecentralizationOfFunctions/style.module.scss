@@ -1,0 +1,93 @@
+.authen_menu {
+  height: 100%;
+
+  @media screen and (max-width: 767px) {
+    overflow: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+  }
+}
+
+.authen_menu_left {
+  border-right: 1px solid #e0e3e6;
+  padding: 16px 8px 16px 16px;
+
+  @media screen and (max-width: 767px) {
+    border: none;
+    border-bottom: 0.5px solid #e1e3e5;
+  }
+
+  :global {
+    .ant-menu {
+      max-height: 380px;
+      overflow: auto;
+      border: none !important;
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+      @media screen and (max-width: 767px) {
+        overflow: hidden;
+        max-height: none;
+      }
+    }
+
+    .ant-menu-item {
+      @media screen and (max-width: 767px) {
+        margin: 0 !important;
+      }
+    }
+  }
+}
+
+.authen_menu_right {
+  padding: 16px;
+
+  :global {
+    .ant-collapse-borderless {
+      background-color: transparent !important;
+    }
+
+    .ant-collapse-header,
+    .ant-collapse-content-box {
+      padding: 0 !important;
+    }
+
+    .ant-collapse-content {
+      margin-top: 16px;
+    }
+
+    .ant-collapse-expand-icon {
+      .anticon {
+        height: 22px;
+        width: 22px;
+        border: 1px solid #5e6368;
+        border-radius: 50%;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #5e6368;
+      }
+    }
+
+    .ant-collapse-header-text {
+      font-weight: 500;
+    }
+  }
+}
+
+.permission_content {
+  max-height: 470px;
+  overflow: auto;
+  padding-right: 8px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  :global {
+    .ant-collapse-item-active {
+      .ant-collapse-expand-icon {
+        svg {
+          transform: rotate(180deg);
+        }
+      }
+    }
+  }
+}

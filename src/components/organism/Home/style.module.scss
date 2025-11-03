@@ -1,0 +1,111 @@
+.switch_account_modal {
+  @media screen and (max-width: 320px) {
+    .radio_group {
+      height: calc(-345px + 100vh);
+    }
+  }
+
+  :global {
+    .ant-modal-body {
+      padding: 16px 8px 16px 16px;
+      overflow: hidden !important;
+      height: calc(-470px + 100vh);
+
+      @media screen and (max-width: 320px) {
+        height: calc(-270px + 100vh);
+      }
+    }
+
+    .ant-modal-content {
+      padding: 0;
+    }
+
+    .ant-modal-header {
+      padding: 16px;
+      height: 60px;
+      border-bottom: 1px solid #e0e3e6;
+      margin-bottom: 0;
+    }
+
+    .ant-modal-footer {
+      padding: 7px 16px;
+      height: 60px;
+      border-top: 1px solid #e0e3e6;
+      margin: 0;
+    }
+
+    .switch-item {
+      max-height: 355px;
+      overflow: auto;
+      padding-right: 8px;
+      -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+      .app_card {
+        &:not(:last-child) {
+          margin-bottom: 12px;
+        }
+      }
+    }
+  }
+}
+
+.switch_workspace_empty {
+  height: 100%;
+}
+
+.radio_group {
+  width: 100%;
+  height: calc(-545px + 100vh);
+  overflow: auto;
+  overflow-x: hidden;
+  padding-right: 14px;
+  -webkit-overflow-scrolling: touch; /* Cho iOS Safari */
+
+  :global {
+    .ant-radio-group {
+      width: 100%;
+    }
+
+    .ant-radio-wrapper {
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 10px;
+      margin: 4px;
+      transition: 0.3s ease;
+
+      &:not(:last-child) {
+        margin-bottom: 12px;
+      }
+    }
+
+    .ant-radio-wrapper-checked {
+      border: 1px solid #83a3b6;
+      box-shadow:
+        0px 1px 2px 0px rgba(16, 24, 40, 0.05),
+        0px 0px 0px 5px #d6e0e7;
+    }
+
+    .ant-radio {
+      position: absolute;
+      left: -9999px;
+      overflow: hidden;
+    }
+
+    .ant-radio + * {
+      display: block;
+      padding: 0 !important;
+      overflow: hidden;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .ant-image {
+      flex: none;
+
+      img {
+        border-radius: 50%;
+      }
+    }
+  }
+}

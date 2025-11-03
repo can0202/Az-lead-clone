@@ -1,0 +1,9 @@
+.staff_involved_table {
+  :global {
+    .ant-table-body {
+      @media screen and (max-width: 767px) {
+        min-height: 187px
+      }
+    }
+  }
+}

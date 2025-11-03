@@ -1,0 +1,69 @@
+.pagination_table {
+  text-align: right;
+  padding: 12px !important;
+  margin: 0px !important;
+  border-radius: 8px;
+  height: 64px;
+
+  @media (max-width: 500px) {
+    text-align: center;
+  }
+
+  :global {
+
+    li,
+    li button {
+
+      &.ant-pagination-item-active {
+        background-color: #E9EFF9 !important;
+
+        a {
+          color: #fff !important;
+        }
+      }
+
+    }
+
+    .ant-pagination-options {
+      display: none;
+    }
+
+    .ant-pagination-total-text {
+      position: absolute;
+      left: 12px;
+      width: 80%;
+      font-weight: 500;
+      line-height: 40px;
+      height: 40px;
+    }
+
+    .ant-pagination-item {
+      border: none !important;
+      border-radius: 8px !important;
+      height: 38px !important;
+      width: 38px;
+
+      >div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 38px;
+      }
+    }
+
+    .ant-pagination-prev,
+    .ant-pagination-next {
+      border-radius: 8px !important;
+      border: 1px solid #CED3D9 !important;
+      background: #FCFCFC;
+      height: 38px;
+      width: 38px;
+    }
+
+    .ant-pagination-jump-next,
+    .ant-pagination-jump-prev {
+      height: 38px;
+      width: 38px;
+    }
+  }
+}

@@ -1,0 +1,49 @@
+.config_display {
+
+  :global {
+
+    .ant-popover-inner,
+    .ant-popconfirm-description {
+      padding: 0 !important;
+    }
+
+    .ant-table-wrapper {
+      border: none !important;
+      border-radius: 0 !important;
+
+      .ant-table-tbody {
+
+        .ant-table-row-selected,
+        .selected-row {
+          .ant-table-cell {
+            background-color: #fff !important;
+          }
+        }
+
+        .disabled-row {
+          .ant-table-cell {
+            .anticon-menu {
+              svg {
+                opacity: .4;
+              }
+            }
+          }
+        }
+
+      }
+
+      .ant-table-cell {
+        &::before {
+          display: none !important;
+        }
+      }
+    }
+
+    .ant-table-header {
+      border-radius: 0 !important;
+      background-color: #F4F5F6 !important;
+    }
+
+
+  }
+}

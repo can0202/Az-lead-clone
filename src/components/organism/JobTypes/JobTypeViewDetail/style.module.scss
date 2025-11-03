@@ -1,0 +1,34 @@
+.col_item {
+  border-bottom: .5px dashed #BDBDBD;
+  padding-bottom: 8px;
+  flex-flow: nowrap;
+
+  &:not(:last-child) {
+    margin-bottom: 10px;
+  }
+}
+
+.col_left {
+  min-width: 200px;
+
+  :global {
+    p {
+      color: #6C6868;
+    }
+  }
+}
+
+.col_right {
+  :global {
+    p {
+      color: #121111;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 1;
+      margin-bottom: 0;
+      word-break: break-word;
+    }
+  }
+}

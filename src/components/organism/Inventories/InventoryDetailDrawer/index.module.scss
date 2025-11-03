@@ -1,0 +1,40 @@
+.info_attachments {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+
+  :global {
+    .ant-image {
+      height: 124px;
+      width: 100%;
+
+      img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+    }
+
+    .ant-image-mask {
+      border-radius: 12px;
+    }
+  }
+}
+
+
+.info_video {
+
+  :global {
+    .ant-col-md-9 {
+      height: 124px !important;
+    }
+
+    div,
+    iframe {
+      height: 100% !important;
+      width: 100% !important;
+      border-radius: 12px;
+    }
+  }
+}

@@ -1,0 +1,6 @@
+/** @jsxRuntime classic */
+/** @jsx jsx */
+import React from 'react';
+import { SpinnerProps } from './types';
+declare const _default: React.MemoExoticComponent<React.ForwardRefExoticComponent<SpinnerProps & React.RefAttributes<SVGSVGElement>>>;
+export default _default;

@@ -1,0 +1,148 @@
+.permission-collapse {
+
+  .ant-collapse-item .ant-collapse-header {
+    padding: 8px 0 !important;
+  }
+
+  .ant-collapse-content-box {
+    margin-left: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+.cart_content_collapse {
+
+  .ant-collapse-item {
+    padding: 2px 0;
+  }
+
+  .ant-collapse-header {
+    margin: 8px 0 !important;
+    border-radius: 8px !important;
+
+    &:hover {
+      background: #FBF0F2;
+    }
+  }
+
+  .ant-collapse-content-box {
+    padding: 0 !important;
+  }
+
+  .ant-collapse-item {
+    .ant-collapse-expand-icon {
+      margin-left: 8px;
+    }
+
+    .ant-collapse-header {
+      padding: 12px;
+    }
+
+    .ant-collapse-extra {
+      border: 1px solid #ffffff;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      background: #F5F5F5;
+    }
+
+    &:not(:first-child) {
+      border-top: 1px solid #bdbdbd;
+      // border-bottom: 1px solid #bdbdbd;
+    }
+  }
+
+  .ant-collapse-item-active {
+    margin-bottom: 8px;
+    border: 1px dashed #16222A !important;
+    border-radius: 12px !important;
+    box-shadow: none;
+    padding: 0;
+
+
+    .ant-collapse-header {
+      background-repeat: no-repeat !important;
+      background-size: cover !important;
+      background: linear-gradient(180deg, #16222A 0%, #3A6073 100%);
+      background-position: center !important;
+      margin: 0 0 4px 0 !important;
+      padding: 0;
+      border-radius: 12px !important;
+
+      .ant-collapse-expand-icon {
+
+        color: #fff;
+      }
+
+      .icon {
+        path {
+          stroke: #fff;
+        }
+      }
+
+      .name {
+        color: #fff;
+      }
+    }
+  }
+}
+
+
+.warehouse_collapse {
+  justify-content: center;
+  align-items: center;
+
+  .ant-collapse-item-active {
+    border: none !important;
+
+    .ant-collapse-header {
+      border-radius: 0px !important;
+    }
+  }
+
+  .ant-collapse-item {
+    margin-bottom: 0px !important;
+    border-top: none !important;
+
+    &:last-child {
+      .ant-collapse-content-box {
+        border-bottom: none;
+      }
+    }
+  }
+
+  .ant-collapse-content-box {
+    border-bottom: .5px solid #bdbdbd;
+  }
+
+  .ant-collapse-item {
+    padding: 4px;
+
+    &:not(:last-child) {
+      .ant-collapse-header {
+        border-bottom: .5px solid #bdbdbd;
+      }
+    }
+  }
+
+  .ant-collapse-header {
+    margin: 0 0 4px 0 !important;
+    margin-bottom: 2px !important;
+    padding: 8px !important;
+    align-items: center !important;
+    background: transparent !important;
+
+    &:hover {
+      border-radius: 8px !important;
+      background: #FBF0F2 !important;
+      border-bottom: none !important;
+    }
+
+    .ant-collapse-expand-icon {
+      color: black !important;
+      margin: 0 8px 0 0 !important;
+    }
+
+  }
+
+}

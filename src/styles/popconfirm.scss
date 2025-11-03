@@ -1,0 +1,9 @@
+.customer-pop-filter {
+
+  @media screen and (max-height: 892px) {
+    .ant-popconfirm-description {
+      height: 366px;
+      overflow-y: auto;
+    }
+  }
+}

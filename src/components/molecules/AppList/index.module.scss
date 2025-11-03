@@ -1,0 +1,19 @@
+.empty {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  justify-content: center;
+
+  :global {
+    .ant-spin-container {
+      height: 100%;
+
+      &>div {
+        display: flex;
+        align-items: center;
+        height: 100%;
+        justify-content: center;
+      }
+    }
+  }
+}

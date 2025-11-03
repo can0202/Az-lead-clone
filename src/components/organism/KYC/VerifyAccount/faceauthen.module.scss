@@ -1,0 +1,76 @@
+.faceauthen_container {
+  width: 100%;
+}
+
+.camera_container {
+  width: 100%;
+  text-align: center;
+
+  :global {
+    .ant-space-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+  }
+}
+
+.camera_button {
+  width: 109px;
+  height: 109px;
+  border-radius: 50%;
+  background: #fafafa;
+  border: 1px solid #ced3d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+
+  :global {
+    span {
+      width: 40px;
+    }
+  }
+}
+
+.upload_note_card {
+  border-radius: 12px;
+  border: 1px solid #83A3B6;
+  background: #EAF0F3;
+  width: 100%;
+
+  .upload_note_list {
+    :global {
+      .ant-list-item {
+        border: none;
+        padding: 0;
+      }
+    }
+  }
+}
+
+.upload_drop_zone {
+  width: 100%;
+}
+
+.note_wrapper {
+  text-align: center;
+}
+
+.note_title {
+  margin: 8px 0 0 0;
+}
+
+.note_description {
+  margin: 0;
+}
+
+.thumbnail {
+  position: relative;
+  border: 2px solid #fff;
+  margin-top: -12px;
+  margin-bottom: 12px;
+  width: 108px;
+  height: 108px;
+}

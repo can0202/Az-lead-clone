@@ -1,0 +1,13 @@
+/** @jsxRuntime classic */
+/** @jsx jsx */
+import React from 'react';
+import type { AppearanceType, TagColor } from '../../../index';
+declare const BaseTag: React.ForwardRefExoticComponent<React.AllHTMLAttributes<HTMLElement> & {
+    before?: JSX.Element | undefined;
+    contentElement: JSX.Element;
+    after?: JSX.Element | undefined;
+    testId?: string | undefined;
+    appearance?: AppearanceType | undefined;
+    color?: TagColor;
+} & React.RefAttributes<HTMLDivElement>>;
+export default BaseTag;

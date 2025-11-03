@@ -1,0 +1,29 @@
+.avatar_group_count_container {
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1.5714285714285714;
+  list-style: none;
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  white-space: nowrap;
+  text-align: center;
+  vertical-align: middle;
+  background: #E9EFF9;
+  border: 2px solid #FCFCFC;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  margin-left: -8px;
+}
+
+.avatar_group_count {
+  cursor: pointer;
+  color: #316585 !important;
+  white-space: nowrap;
+  text-align: center;
+  font-size: 14px;
+}

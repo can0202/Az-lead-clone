@@ -1,0 +1,48 @@
+.app_inline_date {
+  padding: 0 !important;
+
+  > div > div > div > div {
+    width: 100% !important;
+  }
+
+  :global {
+    div {
+      margin: 0;
+      padding: 0;
+      border: none;
+      color: #121111;
+
+      .edit_button {
+        opacity: 0;
+        cursor: pointer;
+      }
+
+      &:hover {
+        .edit_button {
+          opacity: 1;
+        }
+      }
+    }
+
+    div > div > div[data-read-view-fit-container-width='false'] {
+      width: 100% !important;
+
+      &:hover {
+        border-radius: 6px;
+        cursor: text;
+      }
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 20px;
+      margin: 0;
+      color: #121111;
+    }
+
+    .ant-picker-input {
+      padding: 0 8px;
+    }
+  }
+}

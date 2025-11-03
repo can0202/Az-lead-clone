@@ -1,0 +1,50 @@
+"use strict";
+
+Object.defineProperty(exports, "__esModule", {
+  value: true
+});
+exports.default = void 0;
+var _eslintCodemodUtils = require("eslint-codemod-utils");
+var _createRule = require("../utils/create-rule");
+var _logicalPhysicalMap = require("./logical-physical-map");
+// eslint-disable-next-line import/no-extraneous-dependencies
+
+var rule = (0, _createRule.createLintRule)({
+  meta: {
+    name: 'no-physical-properties',
+    fixable: 'code',
+    docs: {
+      description: 'Disallow physical properties and values in `css` function calls.',
+      recommended: false,
+      severity: 'error'
+    },
+    messages: {
+      noPhysicalProperties: 'Physical properties are not allowed in `css` functions as they do not support different reading modes. Use a logical property instead.',
+      noPhysicalValues: 'Physical values are not allowed in `css` functions.'
+    }
+  },
+  create: function create(context) {
+    return {
+      'CallExpression[callee.name=css] > ObjectExpression Property,CallExpression[callee.name=xcss] > ObjectExpression Property': function CallExpressionCalleeNameCssObjectExpressionPropertyCallExpressionCalleeNameXcssObjectExpressionProperty(node) {
+        if (!(0, _eslintCodemodUtils.isNodeOfType)(node, 'Property')) {
+          return;
+        }
+        if (!(0, _eslintCodemodUtils.isNodeOfType)(node.key, 'Identifier')) {
+          return;
+        }
+        var key = node.key;
+        if (key.name in _logicalPhysicalMap.physicalLogicalMap) {
+          context.report({
+            node: key,
+            messageId: 'noPhysicalProperties',
+            fix: function fix(fixer) {
+              var logicalProperty = _logicalPhysicalMap.physicalLogicalMap[key.name];
+              return fixer.replaceText(key, logicalProperty);
+            }
+          });
+        }
+      }
+    };
+  }
+});
+var _default = exports.default = rule;

@@ -1,0 +1,62 @@
+.app_detail_program {
+  position: relative;
+
+  :global {
+    .ant-tabs-tab {
+      padding-top: 0;
+      padding-bottom: 16px;
+
+      &:hover {
+        color: #D1132A !important;
+      }
+    }
+
+    .ant-tabs-tab-active {
+      .ant-tabs-tab-btn {
+        color: #D1132A !important;
+      }
+    }
+
+    .ant-tabs-ink-bar {
+      background: #D1132A;
+    }
+  }
+}
+
+.col_upload {
+  :global {
+    .ant-upload-wrapper {
+      position: absolute;
+      bottom: 0;
+      left: 54px;
+
+      img {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    .ant-upload {
+      width: auto !important;
+      height: auto !important;
+      border: none !important;
+      border-radius: 50% !important;
+      margin: 0 !important;
+    }
+  }
+}
+
+.card {
+  border-radius: 8px !important;
+  width: 250px;
+
+  :global {
+    .ant-card-body {
+      padding: 8px 12px;
+    }
+
+    .ant-image {
+      margin-right: 12px;
+    }
+  }
+}

@@ -1,0 +1,11 @@
+.app_switch_wrapper {
+  :global {
+    .ant-switch-checked {
+      background: #316585 !important;
+    }
+
+    .ant-switch-disabled {
+      background: #9FA6AD !important;
+    }
+  }
+}

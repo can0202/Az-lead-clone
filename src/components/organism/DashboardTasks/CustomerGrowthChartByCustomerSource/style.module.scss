@@ -1,0 +1,28 @@
+.customer_growth_title {
+  :global {
+    @media screen and (max-width: 767px) {
+      p {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+  }
+}
+
+.customer_growth_card {
+  :global {
+    @media screen and (max-width: 767px) {
+      .ant-row {
+        flex-wrap: wrap;
+      }
+    }
+  }
+}
+
+.customer_growth_total {
+  text-align: right;
+
+  @media screen and (max-width: 767px) {
+    text-align: left;
+  }
+}

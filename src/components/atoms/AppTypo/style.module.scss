@@ -1,0 +1,197 @@
+.h1 {
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 48px;
+  margin: 0;
+}
+
+.h2 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 36px;
+  margin: 0;
+}
+
+.h3 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+  margin: 0;
+
+  @media screen and (max-width: 767px) {
+    font-size: 20px;
+  }
+}
+
+.h4 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  margin: 0;
+}
+
+.h5 {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 0;
+
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+  word-break: break-word;
+}
+
+.p_xl_semi {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  margin: 0;
+}
+
+.p_xl_med {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 28px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 16px;
+  //     line-height: 24px;
+  //   }
+}
+
+.p_xl_reg {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 16px;
+  //     line-height: 24px;
+  //   }
+}
+
+.p_lg_semi {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 14px;
+  //     line-height: 20px;
+  //   }
+}
+
+.p_lg_med {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 14px;
+  //     line-height: 20px;
+  //   }
+}
+
+.p_lg_reg {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 14px;
+  //     line-height: 20px;
+  //   }
+}
+
+.p_md_semi {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 20px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 12px;
+  //     line-height: 16px;
+  //   }
+}
+
+.p_md_med {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 12px;
+  //     line-height: 16px;
+  //   }
+}
+
+.p_md_reg {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  margin: 0;
+  // color: #6C6868;
+}
+
+.p_sm_semi {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 10px;
+  //     line-height: 12px;
+  //   }
+}
+
+.p_sm_med {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 10px;
+  //     line-height: 12px;
+  //   }
+}
+
+.p_sm_reg {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 16px;
+  margin: 0;
+
+  //   @media screen and (max-width: map-get($grid-breakpoints, 'md')) {
+  //     font-size: 10px;
+  //     line-height: 12px;
+  //   }
+}
+
+.span {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+.li {
+  color: #6c6868;
+}
+
+.card_text {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  margin: 0;
+}

@@ -1,0 +1,154 @@
+.board_card {
+  box-shadow: none !important;
+  border: 1px solid #ececec;
+  border-radius: 12px !important;
+  cursor: grab !important;
+  background: #fefefe !important;
+  border: 1px solid #ced3d9;
+  transition: 0.3s ease;
+  width: 367px;
+  cursor: pointer;
+
+  @media screen and (max-width: 767px) {
+    width: 290px;
+  }
+
+  &:hover {
+    border-color: #6F9BE7;
+    background: #EAF0F3 !important;
+
+    .action {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    :global {
+      .popover_action {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  }
+
+  :global {
+    .ant-card-head {
+      padding: 8px 12px;
+      min-height: 48px;
+    }
+
+    .ant-card-body {
+      padding: 8px;
+    }
+
+    .popover_action {
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease;
+    }
+
+    .avatar_text {
+      height: 44px;
+      width: 44px;
+      background: #e9eff9;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 500;
+      font-size: 16px;
+      color: #316585;
+    }
+  }
+}
+
+.isExpired {
+  background-color: #fff6f6 !important;
+  border: 1px dashed #d1132a !important;
+}
+
+// .isHoverCard {
+//   border: 1px solid #6F9BE7;
+// }
+
+.action {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+
+  svg,
+  img {
+    cursor: pointer;
+    font-size: 22px;
+    display: flex;
+    border-radius: 4px;
+    transition: 0.3s ease;
+  }
+}
+
+.title {
+  p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 234px;
+    max-height: 20px;
+  }
+}
+
+.list {
+  :global {
+    .ant-list-item {
+      padding: 0;
+      flex-direction: column;
+      align-items: unset;
+      gap: 12px;
+    }
+
+    .ant-list-item-meta {
+      gap: 8px;
+      align-items: center !important;
+    }
+
+    .ant-list-item-meta-avatar {
+      margin: 0;
+      text-align: center;
+      margin-inline-end: 0px !important;
+    }
+
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 2px;
+    }
+
+    .ant-list-item-meta-content {
+      margin-inline-start: 0px !important;
+    }
+  }
+}
+
+.description_wrapper {
+  :global {
+    :first-child {
+      display: flex;
+    }
+
+    .ant-tag {
+      margin-left: 0 !important;
+      display: inline-flex;
+    }
+  }
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+
+  .tag {
+    padding: 2px 8px !important;
+    height: 20px !important;
+    margin: 0 !important;
+  }
+}

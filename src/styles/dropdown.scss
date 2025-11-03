@@ -1,0 +1,95 @@
+.ant-dropdown {
+  .ant-dropdown-menu {
+    background: #fff;
+    padding: 0;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .ant-dropdown-menu-item-divider {
+    margin: 0 !important;
+  }
+
+  .ant-dropdown-menu-item {
+    padding: 5px !important;
+    border-radius: 0 !important;
+
+    a {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 22px;
+      color: #6c6868;
+    }
+  }
+}
+
+.notify-dropdown {
+  z-index: 9;
+  padding: 0;
+  width: 640px;
+
+
+
+  @media screen and (max-width: 767px) {
+    width: 94%;
+    right: 12px !important;
+
+    .ant-dropdown-menu-title-content {
+      width: 100%;
+    }
+  }
+
+
+  .ant-dropdown-menu,
+  .ant-dropdown-menu-item {
+    padding: 0 !important;
+  }
+
+  .ant-card-head {
+    padding: 0 16px;
+    min-height: 52px;
+  }
+
+  .ant-card-actions {
+    background: #fcfcfc;
+    padding: 8px 16px !important;
+    min-height: 52px;
+    position: relative;
+    z-index: 11;
+
+    button {
+      height: 36px;
+      min-width: 146px;
+    }
+
+    li {
+      margin: 0;
+    }
+
+    .footer-action {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  .ant-tabs-tab {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .ant-tabs-tab-btn {
+    margin: 0 !important;
+    padding: 12px 16px 12px 8px;
+  }
+
+  .ant-card {
+    border: none !important;
+  }
+}
+
+.ant-scroll-number {
+  transform: translate(18%, -50%) !important;
+  background: #215dc4;
+  box-shadow: none !important;
+}
